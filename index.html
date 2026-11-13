@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cable Census · Network choices</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <strong>CABLE CENSUS</strong><span>NETWORK CHOICES / 057</span
+      ><button id="export">Export evidence</button>
+    </header>
+    <main>
+      <section class="intro">
+        <h1>What must stay.<br />What can change.</h1>
+        <p>
+          A minimum-cost network is one answer.<br />Knowing its alternatives is
+          another.
+        </p>
+      </section>
+      <section class="stats">
+        <div><span>BASELINE COST</span><strong id="cost"></strong></div>
+        <div>
+          <span>CONNECTED COMPONENTS</span><strong id="components"></strong>
+        </div>
+        <div><span>OPTIMAL FOREST</span><strong id="unique"></strong></div>
+        <p id="verified"></p>
+      </section>
+      <p id="message" role="status" aria-live="polite"></p>
+      <div class="workbench">
+        <section>
+          <div class="toolbar">
+            <label
+              >View<select id="view">
+                <option value="baseline">Baseline minimum forest</option>
+                <option value="without">Without selected link</option>
+                <option value="withLink">Require selected link</option>
+              </select></label
+            ><button id="reset">Reset example</button
+            ><button id="undo">Undo edit</button>
+          </div>
+          <svg
+            id="graph"
+            viewBox="0 0 720 540"
+            role="group"
+            aria-label="Network graph with selectable links"
+          ></svg>
+          <p class="legend">
+            <span>Copper: selected forest</span
+            ><span>Dark: inspected · Dashed: unavailable</span
+            ><span>Layout is topological, not geographic</span>
+          </p>
+          <div class="transport">
+            <button id="play">Play construction</button
+            ><input
+              id="step"
+              type="range"
+              min="0"
+              value="0"
+              aria-label="Kruskal construction step"
+            /><output id="position"></output>
+          </div>
+          <p id="construction"></p>
+        </section>
+        <aside>
+          <label>Inspect link<select id="link"></select></label>
+          <p class="eyebrow">ROLE IN ALL OPTIMAL FORESTS</p>
+          <h2 id="classification"></h2>
+          <p id="explanation"></p>
+          <dl id="details"></dl>
+          <form id="price">
+            <label
+              >Selected link cost<input
+                id="price-value"
+                type="number"
+                min="0"
+                max="1000000"
+                required /></label
+            ><button type="submit">Apply cost change</button>
+          </form>
+          <div class="scenario">
+            <p class="eyebrow">CURRENT SCENARIO</p>
+            <h2 id="scenario-title"></h2>
+            <p id="scenario-detail"></p>
+          </div>
+        </aside>
+      </div>
+      <details>
+        <summary>All link sensitivities</summary>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Link</th>
+                <th>Endpoints</th>
+                <th>Cost</th>
+                <th>Role</th>
+                <th>Removal penalty</th>
+                <th>Required penalty</th>
+              </tr>
+            </thead>
+            <tbody id="links"></tbody>
+          </table>
+        </div>
+      </details>
+      <details>
+        <summary>Network JSON &amp; exports</summary>
+        <p class="hint">
+          1–20 nodes, up to 80 undirected links. Parallel links use different
+          IDs. Costs are nonnegative integers.
+        </p>
+        <textarea
+          id="input"
+          rows="12"
+          spellcheck="false"
+          aria-label="Network JSON"
+        ></textarea>
+        <div class="actions">
+          <button id="apply">Apply network</button
+          ><button id="save">Save network</button
+          ><button id="open">Open network</button
+          ><button id="svg">Export graph SVG</button
+          ><input id="file" type="file" accept=".json" hidden />
+        </div>
+      </details>
+      <details>
+        <summary>How to read this census</summary>
+        <p>
+          Essential links occur in every minimum spanning forest.
+          Interchangeable links occur in some but not all optimal forests.
+          Excluded links occur in none. Removing a link is evaluated by
+          recomputing the best available forest; requiring it contracts that
+          choice before continuing Kruskal's algorithm. Each result includes the
+          actual selected link IDs.
+        </p>
+        <p>
+          A disconnected input is solved separately within each component. An
+          outage that increases the component count is reported as connectivity
+          loss; its lower remaining forest cost is not comparable as a
+          replacement cost. Link roles always refer to the current baseline
+          input, not the selected outage scenario.
+        </p>
+        <p>
+          Minimum-cost trees do not provide redundancy by themselves. This tool
+          studies one required or unavailable link at a time, not simultaneous
+          failures, network capacity, geographic distance or routing latency.
+          Integer arithmetic is exact within the stated bounds. Tie-breaking
+          uses cost, then ASCII link ID.
+        </p>
+      </details>
+      <footer>CABLE CENSUS<span>Every optimum has a story.</span></footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
