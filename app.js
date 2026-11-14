@@ -18,6 +18,10 @@ let report = analyze(example),
   step = report.baseline.trace.length,
   timer = null,
   history = [];
+function message(text) {
+  $("message").textContent = text;
+  $("network-status").textContent = text;
+}
 function stop() {
   clearInterval(timer);
   timer = null;
@@ -41,6 +45,13 @@ function fields() {
   }
 }
 function graph(chosen) {
+  const signature = JSON.stringify(report.input),
+    svgRoot = $("graph");
+  if (svgRoot.dataset.signature === signature) {
+    updateEdges(chosen);
+    return;
+  }
+  svgRoot.dataset.signature = signature;
   const nodes = report.input.nodes,
     coords = new Map(
       nodes.map((n, i) => [
@@ -72,11 +83,12 @@ function graph(chosen) {
       length = Math.hypot(q.x - p.x, q.y - p.y),
       cx = (p.x + q.x) / 2 - ((q.y - p.y) / length) * offset,
       cy = (p.y + q.y) / 2 + ((q.x - p.x) / length) * offset;
-    svg += `<path class="link ${chosen.includes(edge.id) ? "chosen " : ""}${selected === edge.id ? "selected " : ""}${view === "without" && selected === edge.id ? "unavailable" : ""}" d="M${p.x},${p.y} Q${cx},${cy} ${q.x},${q.y}" tabindex="0" role="button" data-edge="${esc(edge.id)}" aria-label="Link ${esc(edge.id)}, ${esc(edge.a)} to ${esc(edge.b)}, cost ${edge.cost}"/><text class="edge-label" x="${0.25 * p.x + 0.5 * cx + 0.25 * q.x}" y="${0.25 * p.y + 0.5 * cy + 0.25 * q.y - 5}">${esc(edge.id)} · ${edge.cost}</text>`;
+    svg += `<g class="edge" tabindex="0" role="button" data-edge="${esc(edge.id)}" aria-label="Link ${esc(edge.id)}, ${esc(edge.a)} to ${esc(edge.b)}, cost ${edge.cost}"><path class="hit" d="M${p.x},${p.y} Q${cx},${cy} ${q.x},${q.y}"/><path class="link" d="M${p.x},${p.y} Q${cx},${cy} ${q.x},${q.y}"/><text class="edge-label" x="${0.25 * p.x + 0.5 * cx + 0.25 * q.x}" y="${0.25 * p.y + 0.5 * cy + 0.25 * q.y - 5}">${esc(edge.id)} · ${edge.cost}</text></g>`;
   }
   for (const [n, p] of coords)
     svg += `<circle class="node" cx="${p.x}" cy="${p.y}" r="20"/><text class="node-label" x="${p.x}" y="${p.y}">${esc(n)}</text>`;
   $("graph").innerHTML = svg;
+  updateEdges(chosen);
 }
 function render() {
   const edge = link(),
@@ -139,8 +151,9 @@ function change(input) {
   step = report.baseline.trace.length;
   fields();
   render();
-  $("message").textContent =
-    "Network recomputed, including all required-link and outage scenarios.";
+  message(
+    "Network recomputed, including all required-link and outage scenarios.",
+  );
 }
 function choose(id) {
   stop();
@@ -179,14 +192,14 @@ $("price").onsubmit = (e) => {
     );
     change(input);
   } catch (error) {
-    $("message").textContent = error.message;
+    message(error.message);
   }
 };
 $("apply").onclick = () => {
   try {
     change(JSON.parse($("input").value));
   } catch (error) {
-    $("message").textContent = error.message;
+    message(error.message);
   }
 };
 $("reset").onclick = () => change(structuredClone(example));
@@ -200,7 +213,7 @@ $("undo").onclick = () => {
   step = report.baseline.trace.length;
   fields();
   render();
-  $("message").textContent = "Previous network restored.";
+  message("Previous network restored.");
 };
 $("step").oninput = (e) => {
   stop();
@@ -245,7 +258,7 @@ $("export").onclick = () =>
 $("save").onclick = () => download("cable-census-network.json", report.input);
 $("svg").onclick = () => {
   const styles =
-    ".link{fill:none;stroke:#b99578;stroke-width:2}.link.chosen{stroke:#9b542e;stroke-width:5}.link.selected{stroke:#394c4e;stroke-width:5}.link.unavailable{stroke-dasharray:6 5;opacity:.5}.edge-label{font:11px monospace;fill:#694931;paint-order:stroke;stroke:#eee2d5;stroke-width:4}.node{fill:#fbf6ef;stroke:#9d7252;stroke-width:2}.node-label{font:13px Arial;fill:#573d2b;text-anchor:middle;dominant-baseline:central}";
+    ".hit{fill:none;stroke:transparent;stroke-width:18}.link{fill:none;stroke:#b99578;stroke-width:2}.edge.chosen .link{stroke:#9b542e;stroke-width:5}.edge.selected .link{stroke:#394c4e;stroke-width:5}.edge.unavailable .link{stroke-dasharray:6 5;opacity:.5}.edge-label{font:11px monospace;fill:#694931;paint-order:stroke;stroke:#eee2d5;stroke-width:4}.node{fill:#fbf6ef;stroke:#9d7252;stroke-width:2}.node-label{font:13px Arial;fill:#573d2b;text-anchor:middle;dominant-baseline:central}";
   download(
     "cable-census-network.svg",
     new XMLSerializer()
@@ -262,10 +275,45 @@ $("file").onchange = async () => {
     if (file.size > 100000) throw Error("Network files must be under 100 KB.");
     change(JSON.parse(await file.text()));
   } catch (error) {
-    $("message").textContent = error.message;
+    message(error.message);
   } finally {
     $("file").value = "";
   }
 };
 fields();
 render();
+
+$("network-open").onclick = () => {
+  stop();
+  $("network-dialog").showModal();
+};
+$("network-close").onclick = () => $("network-dialog").close();
+function updateEdges(chosen) {
+  for (const group of $("graph").querySelectorAll("[data-edge]")) {
+    const included = chosen.includes(group.dataset.edge),
+      was = group.classList.contains("chosen"),
+      line = group.querySelector(".link");
+    group.classList.toggle("chosen", included);
+    group.classList.toggle("selected", selected === group.dataset.edge);
+    group.classList.toggle(
+      "unavailable",
+      view === "without" && selected === group.dataset.edge,
+    );
+    if (
+      included &&
+      !was &&
+      !matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      const length = line.getTotalLength();
+      line.animate(
+        [
+          { strokeDasharray: `${length}`, strokeDashoffset: length },
+          { strokeDasharray: `${length}`, strokeDashoffset: 0 },
+        ],
+        { duration: 420, easing: "ease-out" },
+      );
+    }
+    if (!included)
+      line.getAnimations().forEach((animation) => animation.cancel());
+  }
+}

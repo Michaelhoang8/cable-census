@@ -8,25 +8,11 @@
   </head>
   <body>
     <header>
-      <strong>CABLE CENSUS</strong><span>NETWORK CHOICES / 057</span
+      <h1>Cable Census</h1>
+      <button id="network-open">Edit network</button
       ><button id="export">Export evidence</button>
     </header>
     <main>
-      <section class="intro">
-        <h1>What must stay.<br />What can change.</h1>
-        <p>
-          A minimum-cost network is one answer.<br />Knowing its alternatives is
-          another.
-        </p>
-      </section>
-      <section class="stats">
-        <div><span>BASELINE COST</span><strong id="cost"></strong></div>
-        <div>
-          <span>CONNECTED COMPONENTS</span><strong id="components"></strong>
-        </div>
-        <div><span>OPTIMAL FOREST</span><strong id="unique"></strong></div>
-        <p id="verified"></p>
-      </section>
       <p id="message" role="status" aria-live="polite"></p>
       <div class="workbench">
         <section>
@@ -86,6 +72,14 @@
           </div>
         </aside>
       </div>
+      <section class="stats">
+        <div><span>BASELINE COST</span><strong id="cost"></strong></div>
+        <div>
+          <span>CONNECTED COMPONENTS</span><strong id="components"></strong>
+        </div>
+        <div><span>OPTIMAL FOREST</span><strong id="unique"></strong></div>
+        <p id="verified"></p>
+      </section>
       <details>
         <summary>All link sensitivities</summary>
         <div class="table-wrap">
@@ -105,27 +99,7 @@
         </div>
       </details>
       <details>
-        <summary>Network JSON &amp; exports</summary>
-        <p class="hint">
-          1–20 nodes, up to 80 undirected links. Parallel links use different
-          IDs. Costs are nonnegative integers.
-        </p>
-        <textarea
-          id="input"
-          rows="12"
-          spellcheck="false"
-          aria-label="Network JSON"
-        ></textarea>
-        <div class="actions">
-          <button id="apply">Apply network</button
-          ><button id="save">Save network</button
-          ><button id="open">Open network</button
-          ><button id="svg">Export graph SVG</button
-          ><input id="file" type="file" accept=".json" hidden />
-        </div>
-      </details>
-      <details>
-        <summary>How to read this census</summary>
+        <summary>Link classification &amp; model</summary>
         <p>
           Essential links occur in every minimum spanning forest.
           Interchangeable links occur in some but not all optimal forests.
@@ -149,8 +123,33 @@
           uses cost, then ASCII link ID.
         </p>
       </details>
-      <footer>CABLE CENSUS<span>Every optimum has a story.</span></footer>
     </main>
+    <dialog id="network-dialog" aria-labelledby="network-heading">
+      <div class="dialog-head">
+        <h2 id="network-heading">Edit network</h2>
+        <button id="network-close">Close</button>
+      </div>
+      <p id="network-status" role="status"></p>
+      <section>
+        <p class="hint">
+          1–20 nodes, up to 80 undirected links. Parallel links use different
+          IDs. Costs are nonnegative integers.
+        </p>
+        <textarea
+          id="input"
+          rows="12"
+          spellcheck="false"
+          aria-label="Network JSON"
+        ></textarea>
+        <div class="actions">
+          <button id="apply">Apply network</button
+          ><button id="save">Save network</button
+          ><button id="open">Open network</button
+          ><button id="svg">Export graph SVG</button
+          ><input id="file" type="file" accept=".json" hidden />
+        </div>
+      </section>
+    </dialog>
     <script type="module" src="app.js"></script>
   </body>
 </html>

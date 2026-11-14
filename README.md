@@ -12,6 +12,8 @@ python run.py --port 8000
 
 Requires Python 3.10+; open http://127.0.0.1:8000 in a modern browser. No runtime packages, external services or CDN assets.
 
+The network map uses persistent, keyboard-selectable links with enlarged hit areas. Forest construction animates newly selected connections; reduced-motion preferences disable the animation. Open **Edit network** for JSON editing and graph exports.
+
 ```sh
 npm test
 npm run check
