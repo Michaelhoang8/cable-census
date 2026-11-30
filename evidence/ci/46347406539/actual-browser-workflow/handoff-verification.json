@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
+  "review_revision": 1,
+  "implementation_sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e",
+  "layer_counts": {
+    "road_nodes": 16269,
+    "roads": 19416,
+    "review_moves": 1,
+    "signals_source": 1822,
+    "signals_review": 1822
+  },
+  "road_vertices": 177602,
+  "projected_coordinate_and_length_comparisons": 381908,
+  "max_independent_utm_axis_error_m": 0.0004490390419960022,
+  "utm_tolerance_m": 0.001,
+  "dxf_entities_exactly_reconciled": 23061,
+  "nearest_signal_queries_exhaustively_checked": 37,
+  "all_publisher_record_hashes_and_attributes_checked": true,
+  "package_member_sha256": {
+    "quality.json": "c2e32a50124e8a0f1bfc9bbed98819c0a325678d43771dc7d32fe5518818e822",
+    "review.json": "313047daa22cfa23f58b33e57deee7dbed8a49b5045ce18d029bab48433b97ea",
+    "handoff.dxf": "26fafaf2425f0fc33b2439c35632c36034d33b85fbf00e3d33914d6de7f4f370",
+    "crs.json": "bf8d019fc2954f8a56a930c9a95a4f5ef38a3d72c2300074579cfce07c661284",
+    "handoff.qgs": "bacc9cac2d7e5d8c16121aad1a4af2944725e60bfc388e6de587ae35dd13d0ed",
+    "manifest.json": "a911b95a0ddf5397cfe130a4d7833d96a376449608f8057dfd16168d18d280a5",
+    "source-manifest.json": "49ef0be146b312c088767f8716cda6d589fb130a2f3d82fb3fd4a386df0a19f1",
+    "handoff.gpkg": "0e059f4c88efab050651af9473fa158058b86a94fd5f55a9bd1715a60907ca6b"
+  },
+  "scope": "Independent raw publisher projection/identity, stdlib SQLite/WKB and ASCII DXF readers, NumPy segment projection, QGIS XML paths. No app helpers or GDAL/PROJ/GEOS/ezdxf imports.",
+  "limits": "Not survey validation, road routing, electrical connectivity, QGIS/AutoCAD GUI execution or field correction approval. UTM series agreement is bounded to 1 mm over this corpus; DXF-to-GPKG coordinate equality is exact.",
+  "verifier_sha256": "d1d502efdc80d9bc01840916e2a3cdc7d7566c34cf0ccd00750f99d19883f00c"
+}
