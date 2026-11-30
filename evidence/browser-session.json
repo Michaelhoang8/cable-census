@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-11-30T03:15:56.427515+00:00",
+  "scope": "Actual root-operated CUA browser observations relayed during the coordinated session, plus this agent's separate executed file and read-only SQLite verification. No invented interactions or local Playwright execution.",
+  "source_snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
+  "native_method_sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e",
+  "source_xy_m": [
+    285154.350822074,
+    5659685.025820017
+  ],
+  "review_event": {
+    "revision": 1,
+    "asset_id": "1109001256",
+    "payload": {
+      "note": "Workflow test only: authored shift of 8 m east and 4 m north to verify the separate review layer and GIS export. No field measurement or correction to the City of Calgary source is asserted.",
+      "proposed": [
+        285162.350822074,
+        5659689.025820017
+      ],
+      "status": "propose"
+    },
+    "created_at": "2026-11-30T02:59:16.517309+00:00"
+  },
+  "workflow": [
+    "Loaded downtown publisher signal 1109001256, inspected source attributes, source licence/CRS and contextual road candidates.",
+    "Inspected an explicitly authored +8 m easting / +4 m northing proposal; original publisher coordinates stayed unchanged.",
+    "Saved review revision 1. A second tab's revision-0 save returned HTTP 409 and retained its draft. Reload read revision 1.",
+    "Expanded segment 17314 endpoint topology without claiming physical network connectivity.",
+    "Built publication 54797f8e19a44fe1b96ce4735da523c9 and downloaded its actual ZIP through the native browser UI.",
+    "Found the active build message remained after completion. Preserved the exact old client, fixed terminal status/poll ownership, and added eight executed Node regressions plus a hosted browser assertion.",
+    "Reloaded the corrected client and explicitly built publication 735b1b69b7f043a4b4408b2ba6a841d7. Both the article and active status showed completion. This fresh request is not the exact-idempotent-retry test.",
+    "Measured mobile width/scroll width 375/375 px with 349 x 320 px canvases; inspected stacked comparison and focused saved editor fields without another save.",
+    "Legacy route: selected D-F cost 8 and required the link. Final cost 18 versus baseline 14, one component and cycle-property validation passed."
+  ],
+  "browser_logs": {
+    "main_warning_error_entries": [],
+    "mobile_warning_error_entries": [],
+    "legacy_warning_error_entries": [],
+    "scope": "Final actual root browser checks; not an assertion about every browser or all accessibility criteria."
+  },
+  "first_download": {
+    "file": "evidence/browser-handoff.zip",
+    "bytes": 8315124,
+    "sha256": "e4825a1069be43dde4df51ea05488a448c33e0f42321801ad7b8eecd86215ed2",
+    "verification_report": "evidence/browser-download-verification.json",
+    "verification_report_sha256": "9fdd902fc3025ffc9977a37da2fed3eef21c9e936c3e1c70c86868e84ce8c6b2",
+    "ledger_scope_at_execution": {
+      "passed": true,
+      "published_revision": 1,
+      "current_revision": 1,
+      "review_events": 1,
+      "current_reviewed_assets": 1,
+      "publication_states": {
+        "completed": 1
+      },
+      "all_native_accepted_members_exact": true
+    },
+    "independent_coordinate_length_checks": 381908,
+    "exact_dxf_entities": 23061,
+    "exhaustive_nearest_queries": 37
+  },
+  "final_ledger_report": "evidence/browser-final-ledger.json",
+  "final_ledger_sha256": "8a0300ce0506c37293e32cb4c7a0c3f3c3bee91bce48559b485d8f589c6b2513",
+  "capture_manifest": "docs/screenshots/manifest.json",
+  "capture_manifest_sha256": "fef4a97fc118f6d593b8018ea6f61fb825e795bc62ce05b4c047006c7cde5930",
+  "capture_file_sha256": {
+    "docs/screenshots/overview.jpg": "ddc905030a6779a100fb2df5336500b1303326c609ce38e6f84bdfed8eca5eb1",
+    "docs/screenshots/source.jpg": "7cc3bca12112b02716330f330d749566722e7e6abeae9205819ed19952d9596c",
+    "docs/screenshots/asset-record.jpg": "69a25770a76b9291e1552d9d8dabc57205ac12cee6305cf67cf790d4ff73e362",
+    "docs/screenshots/proposal.jpg": "1e0a60187f18a7aa1352a6989d31a395785334dd73992bc98b328fdbc3c8245d",
+    "docs/screenshots/revision-conflict.jpg": "8330990031a531ebcfdb2a76156bf99a35cfd71f1766084d0c91c59d58371353",
+    "docs/screenshots/saved-comparison.jpg": "d42868a1abbe72028c025d8dd3c3dd97e192c817eb237b0480e1f583b50c0330",
+    "docs/screenshots/candidates.jpg": "3f55da7864b44d185c44d9c437da9f07716322b63695101a4361a80afc1f379e",
+    "docs/screenshots/handoff.jpg": "28d4173ed23ef7d448c20b76c65feda09965dd1989ac1a89bd92fb5783961b07",
+    "docs/screenshots/mobile.jpg": "ce997e37dfa0b2ec012b2dcb74acfe1810b35a25a5377c2eb97433427409af58",
+    "docs/screenshots/mobile-comparison.jpg": "46b4636cdde0da050c3e8f6a9d206ce06307fdf4357b2d303ca2dbf790a4114e",
+    "docs/screenshots/mobile-editor.jpg": "5d16308ad46f61c786f6ba57f8519c7a31a90c7e093b35b2dafd4856f29cd8ea",
+    "docs/screenshots/legacy.jpg": "b811c547e7976d5b51db04912ce7e13cf61b188f205431a687f495ff1bc75951"
+  },
+  "source_bindings": {
+    "web/app.js": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+    "web/index.html": "84601c6e17b24705a68c337ca0ffcbc7cf410034d4cc9d62f55f266228e22c55",
+    "web/style.css": "7a1809389c1f20626154953e19eea9de6127737c2923b77024e7373c9a31e1ce",
+    "web/legacy.css": "41b335f2a6fe6263d92f43f20044d27330079ddf74f4f56d42326589620014e8",
+    "web/fonts/manifest.json": "7dbbde7095765f00e1ff7c8ab569a9a7b223dfb6308dec9b9922d906e4ec7ef0",
+    "app.js": "e7cc497b8b32b1222ecad7e2e7c097baf0efb46febf5eef9e4388c5146ccd9ee",
+    "core.js": "9263f2e3bb44a30e5a577747f566a128491047a4a44bb3d183aed8311b3d2d21",
+    "style.css": "a22fa8aed763116182fa20f6b37b9a34df0a9982fb43363399e6331e2f79b528",
+    "index.html": "d0257d3223c78ac7c0049dabaa2c6cb5a7cde1061b3579e9f26d647ae80098c0",
+    "worker.js": "13f2628d6085daacc98a32887fe7e476dfb3f8c3550bb8cbdc79acfa1fe72f26",
+    "census/server.py": "2f3c7b272006614010c3ad425d73d6b6362fbd6978ce24ba5bb2644d3d7a7312",
+    "run.py": "5924ced76bfee0a95c832a8e82b696dc679ec50a9622cf51865932ed8588bec3"
+  },
+  "limits": "The proposal and forced network edge are deliberate workflow fixtures. No field survey, actual utility connectivity, GIS/AutoCAD desktop execution or production infrastructure claim. First-download verification retains its earlier one-publication ledger snapshot; the final ledger records two explicit builds."
+}

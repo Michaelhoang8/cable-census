@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
+  "review_revision": 1,
+  "implementation_sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e",
+  "layer_counts": {
+    "roads": 19416,
+    "signals_review": 1822,
+    "signals_source": 1822,
+    "review_moves": 1,
+    "road_nodes": 16269
+  },
+  "road_vertices": 177602,
+  "projected_coordinate_and_length_comparisons": 381908,
+  "max_independent_utm_axis_error_m": 0.0004490390419960022,
+  "utm_tolerance_m": 0.001,
+  "dxf_entities_exactly_reconciled": 23061,
+  "nearest_signal_queries_exhaustively_checked": 37,
+  "all_publisher_record_hashes_and_attributes_checked": true,
+  "package_member_sha256": {
+    "quality.json": "fb3ec66e02a84b43cd0077821ce154948a40d00d1505f0d79ab2dc4c26c6a072",
+    "handoff.qgs": "8f91fcbdbf712114a64a36956bda947243b8ad520bc7af001b2d43086c26b7a9",
+    "review.json": "8bb7f240a83f989aadbcd0315585ec095834fd929e0bf1a37c32cecea4f4a996",
+    "source-manifest.json": "49ef0be146b312c088767f8716cda6d589fb130a2f3d82fb3fd4a386df0a19f1",
+    "handoff.dxf": "858dcace98267d04d336eb92943c1ee6ae61bfe2bcb2211735e3a76e4e5e5924",
+    "crs.json": "bf8d019fc2954f8a56a930c9a95a4f5ef38a3d72c2300074579cfce07c661284",
+    "manifest.json": "f5f3d42efc6e30b9829182394efc3733b2ef15c037a78b7653eb5dad9d552af8",
+    "handoff.gpkg": "ac6cf4a375584d6ea7eb04a32064e0413f3cac378724263068aa0cc567c03483"
+  },
+  "scope": "Independent raw publisher projection/identity, stdlib SQLite/WKB and ASCII DXF readers, NumPy segment projection, QGIS XML paths. No app helpers or GDAL/PROJ/GEOS/ezdxf imports.",
+  "limits": "Not survey validation, road routing, electrical connectivity, QGIS/AutoCAD GUI execution or field correction approval. UTM series agreement is bounded to 1 mm over this corpus; DXF-to-GPKG coordinate equality is exact.",
+  "browser_download_sha256": "e4825a1069be43dde4df51ea05488a448c33e0f42321801ad7b8eecd86215ed2",
+  "browser_download_bytes": 8315124,
+  "publication_id": "54797f8e19a44fe1b96ce4735da523c9",
+  "receipt_sha256": "1c6e4671a7f7371a7c36cc5dc03eb92f1b2625acc569aeeb6c320aa8674b12ce",
+  "read_only_sqlite_reconciliation": {
+    "passed": true,
+    "published_revision": 1,
+    "current_revision": 1,
+    "review_events": 1,
+    "current_reviewed_assets": 1,
+    "publication_states": {
+      "completed": 1
+    },
+    "all_native_accepted_members_exact": true
+  },
+  "scope_addition": "Actual downloaded ZIP checked from an owned byte snapshot, then matched to completed SQLite receipt, independently replayed review events and native accepted-folder bytes. No database or service changes.",
+  "browser_wrapper_sha256": "f0b93938d58163d35507d644f9e7d0580a043f43daf5297c1cb344032e741b8c"
+}

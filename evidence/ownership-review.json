@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-11-30T02:51:23.384795+00:00",
+  "reviewer": "event_platform",
+  "scope": "Bounded independent source read only: immutable source admission, SQLite review/publication transactions, accepted-directory publication and restart reconciliation, owner lifetime/child cleanup, and HTTP header/body bounds. No Cable tests, GIS/native writer, live database, service or browser execution by this reviewer.",
+  "reviewed_sources": {
+    "census/source.py": "994a7174a01db7fb4c294a96d19c3b28c286c5c2a09c8537f2544af704ef4e63",
+    "census/store.py": "f26cd337fa356b54c3ae13c5f6452eada0aaa7c2755186638023ff5c06f29d32",
+    "census/service.py": "01d5273d8df56a452af385bace82c6dc6add79eb7d128185285960d4fbf77956",
+    "census/cli.py": "6e53a4cac9e25b780b431bb8b7b154dfa58039450e7bd028ef98ca28abd53bfb",
+    "census/server.py": "2f3c7b272006614010c3ad425d73d6b6362fbd6978ce24ba5bb2644d3d7a7312",
+    "scripts/qualify.py": "b49277998bac35fabd2dbc5967876ea5c31b16413728dab30749cd46a02ab0af"
+  },
+  "hash_policy": "SHA256 of exact current source bytes; formatted source uses LF.",
+  "findings": [
+    {
+      "issue": "Service initialization created accepted/staging directories after acquiring the Store lock but before the close-on-failure boundary.",
+      "resolution": "Both directory creations now sit inside the exception boundary that closes Store before rethrowing.",
+      "verification": "Focused source re-read."
+    },
+    {
+      "issue": "A socket idle timeout alone permitted indefinitely dripped request headers to occupy bounded admission slots.",
+      "resolution": "An absolute 3-second shutdown timer covers request-line/header parsing and is cancelled when parsing ends.",
+      "verification": "Focused source re-read; owner reports actual idle/drip socket regressions separately."
+    },
+    {
+      "issue": "Windows virtualenv Python may be a redirector, so a Popen handle can refer to a launcher rather than the analytical process.",
+      "resolution": "Windows worker uses sys._base_executable with explicit package paths. The CLI writes its actual PID/executable; qualification requires the recorded PID to equal the owned process handle before cancellation and verifies exit.",
+      "verification": "Focused source re-read; owner-executed native proof is separate."
+    }
+  ],
+  "remaining_findings": [],
+  "owner_reported_validation": "Owner reports 21 Python tests and native qualification including cancellation/reap; those executions were not performed by this reviewer.",
+  "limits": "Trusted local workspace and bounded published profile. This is not a complete security audit or a claim of production recovery or performance."
+}

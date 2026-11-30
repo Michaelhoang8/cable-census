@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "source_snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
+  "implementation": {
+    "sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e",
+    "files": {
+      "census/source.py": "994a7174a01db7fb4c294a96d19c3b28c286c5c2a09c8537f2544af704ef4e63",
+      "census/geometry.py": "e350365d5b73e16ecb1a94b5ca0e3c8a3f8310e689a7be51586e6ea79056e5f3",
+      "census/handoff.py": "e9e2de951ee3235e7645dedd4f570a87b1a4a0e2f11b9132c85efa01d4729a46",
+      "census/store.py": "f26cd337fa356b54c3ae13c5f6452eada0aaa7c2755186638023ff5c06f29d32",
+      "census/service.py": "01d5273d8df56a452af385bace82c6dc6add79eb7d128185285960d4fbf77956",
+      "census/cli.py": "6e53a4cac9e25b780b431bb8b7b154dfa58039450e7bd028ef98ca28abd53bfb",
+      "census/method.py": "95cb6f3c5015e32ff7400072bbaa8dd37e2cc91d4414f3e7da312784261ddf2c",
+      "requirements.txt": "0b6dd5d1d6a00f84b34089294d3c79ccf1de3698cb69903c4232c69dd314d9a5"
+    }
+  },
+  "checks": {
+    "actual_native_handoff": {
+      "passed": true,
+      "elapsed_seconds_after_admission": 9.604425200028345,
+      "review_revision": 1,
+      "later_saved_revision": 2,
+      "archive_bytes": 8314906,
+      "archive_sha256": "a8afa7f6c09147949eab3bdf67994e369b9649aad4eef33af0a272594338cdb7",
+      "idempotent_replay_no_second_job": true
+    },
+    "actual_running_child_cancellation": {
+      "passed": true,
+      "child_pid": 40592,
+      "returncode": 1,
+      "child_identity": {
+        "executable": "C:\\Users\\monst\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "parent_pid": 32680,
+        "pid": 40592
+      },
+      "terminal_state": "interrupted",
+      "accepted_packages": 1,
+      "saved_revision": 2
+    },
+    "actual_owner_pipe_eof": {
+      "passed": true,
+      "pid": 15168,
+      "exit_code": 3,
+      "scope": "Service-launched CLI EOF guard, not machine power loss"
+    },
+    "actual_changed_method_rejection": {
+      "passed": true,
+      "returncode": 1,
+      "output_created": false
+    }
+  },
+  "fixture_scope": "Coordinate edits, cancellation, owner EOF and invalid receipt are deliberate qualification actions. Publisher observations are never modified."
+}

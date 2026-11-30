@@ -1,0 +1,10 @@
+numpy==2.5.5
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio==0.13.0
+ezdxf==1.4.5
+certifi==2026.11.20
+packaging==26.4
+pyparsing==3.3.3
+typing_extensions==4.16.0
+fonttools==4.69.1

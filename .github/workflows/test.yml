@@ -1,29 +1,66 @@
-name: Tests
+name: Native GIS and review contracts
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  verify:
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 5
+  native:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest]
-        node: ['22', '24']
-        include:
-          - os: windows-latest
-            node: '24'
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
     env:
-      PYTHONUTF8: '1'
+      PYTHONUTF8: "1"
+      PROJ_NETWORK: "OFF"
+      OMP_NUM_THREADS: "1"
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: ${{ matrix.node }}
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
-      - run: node --test
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.20.0"
+      - run: python -m pip install -r requirements.txt ruff==0.14.6
+      - run: npm ci
+      - run: python -m ruff check census scripts tests/test_gis.py tests/test_oracle.py serve.py
+      - run: python -m ruff format --check census scripts tests/test_gis.py tests/test_oracle.py serve.py
+      - run: npx prettier --check web/app.js web/style.css web/index.html web/legacy.css tests/ui-state.test.js
+      - run: npm test
       - run: npm run check
-      - run: python -m unittest discover -s tests -v
+      - run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - run: python scripts/qualify.py --output .runtime/native-ci
+      - run: python scripts/verify_handoff.py --package .runtime/native-ci/authored-proposal-handoff.zip --report .runtime/native-ci/independent-verification.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-${{ matrix.os }}
+          include-hidden-files: true
+          path: .runtime/native-ci/
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: "1"
+      PROJ_NETWORK: "OFF"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r requirements.txt playwright==1.58.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/browser_checks.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-browser-workflow
+          include-hidden-files: true
+          path: |
+            .runtime/browser/*.json
+            .runtime/browser/*.zip
+            .runtime/browser/*.png
+            .runtime/browser/*.log
+            .runtime/browser/video/*.webm

@@ -1,0 +1,106 @@
+@font-face {
+  font-family: Epilogue;
+  src: url("/fonts/epilogue.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cousine;
+  src: url("/fonts/cousine.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  background: #121719;
+  color: #e9e8df;
+  font:
+    16px/1.5 Epilogue,
+    sans-serif;
+}
+body,
+main,
+header,
+.workbench,
+aside,
+section,
+dialog,
+.stats,
+.scenario {
+  background: #121719;
+  color: #e9e8df;
+}
+h1,
+h2,
+h3,
+button,
+input,
+select,
+textarea,
+summary {
+  font-family: Epilogue, sans-serif !important;
+}
+button,
+input,
+select,
+textarea {
+  background: #243038;
+  color: #e9e8df;
+  border-color: #697b80;
+}
+p,
+label,
+dt,
+th,
+.eyebrow,
+.legend,
+.stats span {
+  color: #b7c4c6 !important;
+  font-size: 14px;
+}
+svg#graph {
+  background: #15222b;
+  background-image: none;
+}
+svg .link {
+  stroke: #728c95 !important;
+}
+svg .edge.chosen .link {
+  stroke: #e6d38a !important;
+}
+svg .edge.selected .link {
+  stroke: #9be7d8 !important;
+}
+svg .node {
+  fill: #25363d !important;
+  stroke: #c1d5d0 !important;
+}
+svg .node-label {
+  fill: #f0eee4 !important;
+  font-family: Epilogue, sans-serif !important;
+}
+svg .edge-label {
+  fill: #e8e5d4 !important;
+  stroke: #15222b !important;
+  font-family: Cousine, monospace !important;
+}
+dl,
+table,
+details,
+.transport,
+.toolbar,
+.scenario,
+header {
+  border-color: #42575d !important;
+}
+dialog::backdrop {
+  background: #000a;
+}
+a {
+  color: #9be7d8;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #e6d38a;
+  outline-offset: 3px;
+}

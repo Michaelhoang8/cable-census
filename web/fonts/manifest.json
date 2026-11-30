@@ -1,0 +1,34 @@
+{
+  "licence": "SIL Open Font License 1.1, original notices retained",
+  "retrieved_at_utc": "2026-11-30T01:56:21.119831+00:00",
+  "files": [
+    {
+      "file": "epilogue.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/1a18379b7ff79d2b61502b25c726bff655aafb97/ofl/epilogue/Epilogue%5Bwght%5D.ttf",
+      "commit": "1a18379b7ff79d2b61502b25c726bff655aafb97",
+      "bytes": 202996,
+      "sha256": "012f651b45f47c10c7714cb7e3f2f7d9ccb7f235a2cc72c6b273ddc735705c67"
+    },
+    {
+      "file": "epilogue-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/1a18379b7ff79d2b61502b25c726bff655aafb97/ofl/epilogue/OFL.txt",
+      "commit": "1a18379b7ff79d2b61502b25c726bff655aafb97",
+      "bytes": 4394,
+      "sha256": "95ebd6a2e4035b8398c83928fb85297b48441f27f405398c29b59aae899fc747"
+    },
+    {
+      "file": "cousine.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7c22d9f3e219cfd9a1a994a1ba672675034d5a4/ofl/cousine/Cousine-Regular.ttf",
+      "commit": "e7c22d9f3e219cfd9a1a994a1ba672675034d5a4",
+      "bytes": 296856,
+      "sha256": "1da22250675fc4c42fcf3a9736c44bc0570516105331443b663fd5cfbd1412fe"
+    },
+    {
+      "file": "cousine-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7c22d9f3e219cfd9a1a994a1ba672675034d5a4/ofl/cousine/OFL.txt",
+      "commit": "e7c22d9f3e219cfd9a1a994a1ba672675034d5a4",
+      "bytes": 4387,
+      "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d"
+    }
+  ]
+}

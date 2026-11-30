@@ -1,0 +1,100 @@
+{
+  "executed_at_utc": "2026-11-30T02:51:16.325546+00:00",
+  "scope": "Actual local commands executed before browser workflow freeze; no local Playwright execution.",
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -p test_*.py -v",
+      "exit_code": 0,
+      "passed_tests": 21,
+      "elapsed_seconds": 16.763
+    },
+    {
+      "command": "npm test",
+      "exit_code": 0,
+      "passed_tests": 8,
+      "exhaustive_graph_fixtures": 200
+    },
+    {
+      "command": "npm run check",
+      "exit_code": 0
+    },
+    {
+      "command": "ruff check census scripts tests/test_gis.py tests/test_oracle.py serve.py",
+      "exit_code": 0
+    },
+    {
+      "command": "ruff format --check census scripts tests/test_gis.py tests/test_oracle.py serve.py",
+      "exit_code": 0
+    },
+    {
+      "command": "prettier --check web/app.js web/index.html web/style.css web/legacy.css",
+      "exit_code": 0
+    }
+  ],
+  "source_sha256_lf": {
+    "census/source.py": "994a7174a01db7fb4c294a96d19c3b28c286c5c2a09c8537f2544af704ef4e63",
+    "census/geometry.py": "e350365d5b73e16ecb1a94b5ca0e3c8a3f8310e689a7be51586e6ea79056e5f3",
+    "census/handoff.py": "e9e2de951ee3235e7645dedd4f570a87b1a4a0e2f11b9132c85efa01d4729a46",
+    "census/store.py": "f26cd337fa356b54c3ae13c5f6452eada0aaa7c2755186638023ff5c06f29d32",
+    "census/service.py": "01d5273d8df56a452af385bace82c6dc6add79eb7d128185285960d4fbf77956",
+    "census/cli.py": "6e53a4cac9e25b780b431bb8b7b154dfa58039450e7bd028ef98ca28abd53bfb",
+    "census/server.py": "2f3c7b272006614010c3ad425d73d6b6362fbd6978ce24ba5bb2644d3d7a7312",
+    "tests/test_gis.py": "4845073c92a5689e26e3fa24947a218c137cfc27802283c492c4f52a3ca70cee",
+    "tests/test_oracle.py": "7c0e90d3b13334a0d8572b8aaee6e50529bebdfc871e2dd08bd57c76fd5eff7e",
+    "web/app.js": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+    "scripts/verify_handoff.py": "d1d502efdc80d9bc01840916e2a3cdc7d7566c34cf0ccd00750f99d19883f00c",
+    "scripts/qualify.py": "b49277998bac35fabd2dbc5967876ea5c31b16413728dab30749cd46a02ab0af",
+    "run.py": "011dfd56a6319b7a143deb0ed7584f2b79f2c60304f412e37c710fc1a4ea4f32",
+    "tests/test_server.py": "7b63f8d2bf3d9181dca99de4314bf94adbbe0510e03258053af41834ed32bef1",
+    "scripts/browser_checks.py": "6840dba7cb854eddf560d1b2c16f80c9033c35b41b222b40ec3e705675c56ecd"
+  },
+  "followup": {
+    "scope": "Original static entry point now receives the same dark stylesheet and local font assets as /legacy/; GIS UI and numerical method unchanged.",
+    "command": "python -m unittest discover -s tests -p test_server.py -v",
+    "passed_tests": 1,
+    "exit_code": 0
+  },
+  "ui_failure_followup": {
+    "scope": "Committed-save/failed-inspection and failed-reload messages corrected; normal visual flow unchanged. Actual fault assertions added to hosted Playwright script, not executed locally.",
+    "node_syntax_exit_code": 0,
+    "ruff_exit_code": 0,
+    "python_compile_exit_code": 0
+  },
+  "terminal_status_followup": {
+    "executed_at_utc": "2026-11-30T03:07:46.240172+00:00",
+    "scope": "Actual client-only correction after browser review. The native method, native artifacts and previous test/source bindings are unchanged. Earlier source_sha256_lf records the pre-follow-up source; hashes below identify final changed files.",
+    "checks": [
+      {
+        "command": "npm test",
+        "exit_code": 0,
+        "passed_tests": 16,
+        "legacy_tests": 8,
+        "client_state_race_tests": 8
+      },
+      {
+        "command": "npm run check",
+        "exit_code": 0
+      },
+      {
+        "command": "prettier --check web/app.js web/style.css web/index.html web/legacy.css tests/ui-state.test.js",
+        "exit_code": 0
+      },
+      {
+        "command": "ruff check scripts/browser_checks.py scripts/verify_browser.py",
+        "exit_code": 0
+      },
+      {
+        "command": "ruff format --check scripts/browser_checks.py scripts/verify_browser.py",
+        "exit_code": 0
+      }
+    ],
+    "hosted_browser_assertion": "Completed status assertion added; not executed locally.",
+    "source_sha256_lf": {
+      "web/app.js": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+      "tests/ui-state.test.js": "feb0e2c70d8c103e15cb9c6f1f000d9e88f864134959c57fc65b966490cfbc86",
+      "scripts/browser_checks.py": "ec78ffc20b7271fbfd5f48d62ada5e5db699acef33c713c45636e193034d2bc5",
+      ".github/workflows/test.yml": "014dfbcf9c1fd839ec44b0230aa4d8c37eee687af22903e87393e25950c7a90c"
+    },
+    "preserved_pre_fix_client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9"
+  }
+}

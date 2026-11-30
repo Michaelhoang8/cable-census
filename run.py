@@ -7,7 +7,9 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = {'/worker.js': ('worker.js', 'text/javascript'), '/': ('index.html', 'text/html'), '/style.css': ('style.css', 'text/css'),
-          '/app.js': ('app.js', 'text/javascript'), '/core.js': ('core.js', 'text/javascript')}
+          '/app.js': ('app.js', 'text/javascript'), '/core.js': ('core.js', 'text/javascript'),
+          '/fonts/epilogue.ttf': ('web/fonts/epilogue.ttf', 'font/ttf'),
+          '/fonts/cousine.ttf': ('web/fonts/cousine.ttf', 'font/ttf')}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -17,6 +19,8 @@ class Handler(BaseHTTPRequestHandler):
         asset = ASSETS.get(urlsplit(self.path).path) if valid else None
         status = 200 if asset else 404 if valid else 400
         body = (ROOT / asset[0]).read_bytes() if asset else b'Not found' if valid else b'Use a loopback Host header'
+        if asset and asset[0] == 'style.css':
+            body += b'\n' + (ROOT / 'web/legacy.css').read_bytes()
         self.send_response(status)
         self.send_header('Content-Type', (asset[1] if asset else 'text/plain') + '; charset=utf-8')
         self.send_header('Content-Length', str(len(body)))

@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "recorded_at_utc": "2026-11-30T03:15:56.417374+00:00",
+  "scope": "Twelve genuine local workflow captures; no generated mockups, GIS desktop screenshots or local Playwright execution.",
+  "base_url": "http://127.0.0.1:8922",
+  "status_followup": {
+    "preserved_client": "evidence/ui-before-terminal-status.js",
+    "pre_fix_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+    "final_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+    "change": "Terminal publication status and stale-poll ownership only. Seven earlier captures retain their exact old-client binding. Native method and source records unchanged.",
+    "final_browser_observation": "Saved revision 1 handoff completed. Download is ready."
+  },
+  "measured_layout": {
+    "mobile": {
+      "document_client_width": 375,
+      "document_scroll_width": 375,
+      "height": 844,
+      "map_canvas_css_dimensions": [
+        349,
+        320
+      ]
+    },
+    "legacy_desktop": {
+      "document_client_width": 1265,
+      "document_scroll_width": 1265,
+      "height": 720
+    },
+    "note": "Image pixel dimensions are read from the actual files. Browser viewport setup initially failed to change size; only the later measured 375 px mobile session is represented by the three mobile images."
+  },
+  "source_sha256": {
+    "web/app.js": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+    "web/index.html": "84601c6e17b24705a68c337ca0ffcbc7cf410034d4cc9d62f55f266228e22c55",
+    "web/style.css": "7a1809389c1f20626154953e19eea9de6127737c2923b77024e7373c9a31e1ce",
+    "web/legacy.css": "41b335f2a6fe6263d92f43f20044d27330079ddf74f4f56d42326589620014e8",
+    "web/fonts/manifest.json": "7dbbde7095765f00e1ff7c8ab569a9a7b223dfb6308dec9b9922d906e4ec7ef0",
+    "app.js": "e7cc497b8b32b1222ecad7e2e7c097baf0efb46febf5eef9e4388c5146ccd9ee",
+    "core.js": "9263f2e3bb44a30e5a577747f566a128491047a4a44bb3d183aed8311b3d2d21",
+    "style.css": "a22fa8aed763116182fa20f6b37b9a34df0a9982fb43363399e6331e2f79b528",
+    "index.html": "d0257d3223c78ac7c0049dabaa2c6cb5a7cde1061b3579e9f26d647ae80098c0",
+    "worker.js": "13f2628d6085daacc98a32887fe7e476dfb3f8c3550bb8cbdc79acfa1fe72f26",
+    "census/server.py": "2f3c7b272006614010c3ad425d73d6b6362fbd6978ce24ba5bb2644d3d7a7312",
+    "run.py": "5924ced76bfee0a95c832a8e82b696dc679ec50a9622cf51865932ed8588bec3"
+  },
+  "images": [
+    {
+      "file": "docs/screenshots/overview.jpg",
+      "bytes": 71168,
+      "sha256": "ddc905030a6779a100fb2df5336500b1303326c609ce38e6f84bdfed8eca5eb1",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T02:56:59.845452+00:00",
+      "caption": "Actual central-city source signal 1109001256 before review; linked original/review maps.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/source.jpg",
+      "bytes": 84892,
+      "sha256": "7cc3bca12112b02716330f330d749566722e7e6abeae9205819ed19952d9596c",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T02:57:40.908076+00:00",
+      "caption": "Publisher datasets, exact snapshot, licence and explicit EPSG:4326 to EPSG:32612 coordinate convention.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/asset-record.jpg",
+      "bytes": 70079,
+      "sha256": "69a25770a76b9291e1552d9d8dabc57205ac12cee6305cf67cf790d4ff73e362",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T02:58:14.625907+00:00",
+      "caption": "Selected source asset and its original equipment/location attributes.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/proposal.jpg",
+      "bytes": 75204,
+      "sha256": "1e0a60187f18a7aa1352a6989d31a395785334dd73992bc98b328fdbc3c8245d",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T02:59:08.672699+00:00",
+      "caption": "Authored workflow-test proposal, 8 m east and 4 m north, before the revision-1 save.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/revision-conflict.jpg",
+      "bytes": 71658,
+      "sha256": "8330990031a531ebcfdb2a76156bf99a35cfd71f1766084d0c91c59d58371353",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T02:59:46.373803+00:00",
+      "caption": "Actual second-tab revision-0 save rejected with HTTP 409; its unsaved draft remains visible.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/saved-comparison.jpg",
+      "bytes": 71318,
+      "sha256": "d42868a1abbe72028c025d8dd3c3dd97e192c817eb237b0480e1f583b50c0330",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T03:00:32.937346+00:00",
+      "caption": "Saved revision 1: unchanged publisher coordinates beside the explicitly authored proposal.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/candidates.jpg",
+      "bytes": 83592,
+      "sha256": "3f55da7864b44d185c44d9c437da9f07716322b63695101a4361a80afc1f379e",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T03:02:33.656594+00:00",
+      "caption": "Actual segment 17314 candidate and exact endpoint topology inspection.",
+      "client_binding": "pre_terminal_status_fix",
+      "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/handoff.jpg",
+      "bytes": 78154,
+      "sha256": "28d4173ed23ef7d448c20b76c65feda09965dd1989ac1a89bd92fb5783961b07",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T03:11:51.430733+00:00",
+      "caption": "Second explicit revision-1 native build completed; corrected terminal status and download link.",
+      "client_binding": "final",
+      "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/mobile.jpg",
+      "bytes": 33935,
+      "sha256": "ce997e37dfa0b2ec012b2dcb74acfe1810b35a25a5377c2eb97433427409af58",
+      "pixel_dimensions": [
+        375,
+        812
+      ],
+      "file_written_at_utc": "2026-11-30T03:13:15.715000+00:00",
+      "caption": "Actual narrow-screen source-map view; document width 375 px.",
+      "client_binding": "final",
+      "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/mobile-comparison.jpg",
+      "bytes": 33542,
+      "sha256": "46b4636cdde0da050c3e8f6a9d206ce06307fdf4357b2d303ca2dbf790a4114e",
+      "pixel_dimensions": [
+        375,
+        812
+      ],
+      "file_written_at_utc": "2026-11-30T03:13:29.253797+00:00",
+      "caption": "Actual narrow-screen stacked source/proposal comparison for the saved review.",
+      "client_binding": "final",
+      "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/mobile-editor.jpg",
+      "bytes": 43222,
+      "sha256": "5d16308ad46f61c786f6ba57f8519c7a31a90c7e093b35b2dafd4856f29cd8ea",
+      "pixel_dimensions": [
+        375,
+        812
+      ],
+      "file_written_at_utc": "2026-11-30T03:13:40.657429+00:00",
+      "caption": "Actual narrow-screen saved review fields after keyboard focus; no new mutation.",
+      "client_binding": "final",
+      "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    },
+    {
+      "file": "docs/screenshots/legacy.jpg",
+      "bytes": 55178,
+      "sha256": "b811c547e7976d5b51db04912ce7e13cf61b188f205431a687f495ff1bc75951",
+      "pixel_dimensions": [
+        1265,
+        712
+      ],
+      "file_written_at_utc": "2026-11-30T03:14:03.653949+00:00",
+      "caption": "Original network engine: require D-F cost 8; final cost 18, baseline 14, one component, cycle-property check passed.",
+      "client_binding": "legacy",
+      "client_sha256": "e7cc497b8b32b1222ecad7e2e7c097baf0efb46febf5eef9e4388c5146ccd9ee",
+      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+    }
+  ]
+}

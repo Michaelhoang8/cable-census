@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "observed_at_utc": "2026-11-30T03:15:56.425869+00:00",
+  "scope": "Read-only SQLite transaction after final actual browser workflows. This records final review/publication state; the first downloaded package's separate numerical/native-byte oracle is not rerun or relabelled here.",
+  "workspace": {
+    "id": 1,
+    "snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
+    "revision": 1
+  },
+  "review_events": [
+    {
+      "revision": 1,
+      "asset_id": "1109001256",
+      "payload": {
+        "note": "Workflow test only: authored shift of 8 m east and 4 m north to verify the separate review layer and GIS export. No field measurement or correction to the City of Calgary source is asserted.",
+        "proposed": [
+          285162.350822074,
+          5659689.025820017
+        ],
+        "status": "propose"
+      },
+      "created_at": "2026-11-30T02:59:16.517309+00:00"
+    }
+  ],
+  "publications": [
+    {
+      "id": "54797f8e19a44fe1b96ce4735da523c9",
+      "revision": 1,
+      "receipt": {
+        "decisions": {
+          "1109001256": {
+            "note": "Workflow test only: authored shift of 8 m east and 4 m north to verify the separate review layer and GIS export. No field measurement or correction to the City of Calgary source is asserted.",
+            "proposed": [
+              285162.350822074,
+              5659689.025820017
+            ],
+            "status": "propose"
+          }
+        },
+        "implementation": {
+          "files": {
+            "census/cli.py": "6e53a4cac9e25b780b431bb8b7b154dfa58039450e7bd028ef98ca28abd53bfb",
+            "census/geometry.py": "e350365d5b73e16ecb1a94b5ca0e3c8a3f8310e689a7be51586e6ea79056e5f3",
+            "census/handoff.py": "e9e2de951ee3235e7645dedd4f570a87b1a4a0e2f11b9132c85efa01d4729a46",
+            "census/method.py": "95cb6f3c5015e32ff7400072bbaa8dd37e2cc91d4414f3e7da312784261ddf2c",
+            "census/service.py": "01d5273d8df56a452af385bace82c6dc6add79eb7d128185285960d4fbf77956",
+            "census/source.py": "994a7174a01db7fb4c294a96d19c3b28c286c5c2a09c8537f2544af704ef4e63",
+            "census/store.py": "f26cd337fa356b54c3ae13c5f6452eada0aaa7c2755186638023ff5c06f29d32",
+            "requirements.txt": "0b6dd5d1d6a00f84b34089294d3c79ccf1de3698cb69903c4232c69dd314d9a5"
+          },
+          "sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e"
+        },
+        "revision": 1,
+        "schema": 1,
+        "snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28"
+      },
+      "state": "completed",
+      "detail": "Immutable handoff accepted",
+      "created_at": "2026-11-30T03:00:38.554832+00:00",
+      "finished_at": "2026-11-30T03:00:47.574247+00:00"
+    },
+    {
+      "id": "735b1b69b7f043a4b4408b2ba6a841d7",
+      "revision": 1,
+      "receipt": {
+        "decisions": {
+          "1109001256": {
+            "note": "Workflow test only: authored shift of 8 m east and 4 m north to verify the separate review layer and GIS export. No field measurement or correction to the City of Calgary source is asserted.",
+            "proposed": [
+              285162.350822074,
+              5659689.025820017
+            ],
+            "status": "propose"
+          }
+        },
+        "implementation": {
+          "files": {
+            "census/cli.py": "6e53a4cac9e25b780b431bb8b7b154dfa58039450e7bd028ef98ca28abd53bfb",
+            "census/geometry.py": "e350365d5b73e16ecb1a94b5ca0e3c8a3f8310e689a7be51586e6ea79056e5f3",
+            "census/handoff.py": "e9e2de951ee3235e7645dedd4f570a87b1a4a0e2f11b9132c85efa01d4729a46",
+            "census/method.py": "95cb6f3c5015e32ff7400072bbaa8dd37e2cc91d4414f3e7da312784261ddf2c",
+            "census/service.py": "01d5273d8df56a452af385bace82c6dc6add79eb7d128185285960d4fbf77956",
+            "census/source.py": "994a7174a01db7fb4c294a96d19c3b28c286c5c2a09c8537f2544af704ef4e63",
+            "census/store.py": "f26cd337fa356b54c3ae13c5f6452eada0aaa7c2755186638023ff5c06f29d32",
+            "requirements.txt": "0b6dd5d1d6a00f84b34089294d3c79ccf1de3698cb69903c4232c69dd314d9a5"
+          },
+          "sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e"
+        },
+        "revision": 1,
+        "schema": 1,
+        "snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28"
+      },
+      "state": "completed",
+      "detail": "Immutable handoff accepted",
+      "created_at": "2026-11-30T03:07:14.541923+00:00",
+      "finished_at": "2026-11-30T03:07:22.845649+00:00"
+    }
+  ],
+  "accepted_publication_folders": [
+    "54797f8e19a44fe1b96ce4735da523c9",
+    "735b1b69b7f043a4b4408b2ba6a841d7"
+  ]
+}

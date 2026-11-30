@@ -1,0 +1,343 @@
+{
+  "id" : "qr97-4jvx",
+  "name" : "Traffic Signals",
+  "assetType" : "dataset",
+  "attribution" : "The City of Calgary",
+  "averageRating" : 0,
+  "category" : "Health and Safety",
+  "createdAt" : 1520538660,
+  "description" : "This dataset contains the locations of traffic signals that are maintained by the City of Calgary. For more information, see http://www.calgary.ca/Transportation/Roads/Pages/Traffic/Traffic-signals-and-streetlights/Traffic-signals.aspx",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 1052,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locale" : "en_US",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40172121,
+  "provenance" : "official",
+  "publicationAppendEnabled" : true,
+  "publicationDate" : 1699998951,
+  "publicationGroup" : 14924536,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1795950095,
+  "rowsUpdatedBy" : "rb3e-c97r",
+  "tableId" : 19364088,
+  "totalTimesRated" : 0,
+  "viewCount" : 10525,
+  "viewLastModified" : 1795950086,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1525129120,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5920041,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1525129120,
+    "targetAudience" : "public",
+    "workflowId" : 2143,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "55bi-hyk4",
+      "displayName" : "Calgary Open Data"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 584819873,
+    "name" : "INSTDATE",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "instdate",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 149755138,
+    "width" : 104,
+    "format" : {
+      "view" : "date_ymd",
+      "align" : "left"
+    }
+  }, {
+    "id" : 584819874,
+    "name" : "FIRSTROAD",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "firstroad",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62167598,
+    "width" : 208,
+    "format" : { }
+  }, {
+    "id" : 584819875,
+    "name" : "SECONDROAD",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "secondroad",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62167599,
+    "width" : 220,
+    "format" : { }
+  }, {
+    "id" : 584819876,
+    "name" : "QUADRANT",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "quadrant",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62167600,
+    "width" : 72,
+    "format" : { }
+  }, {
+    "id" : 584819877,
+    "name" : "INT_TYPE",
+    "dataTypeName" : "text",
+    "description" : "This field identifies the type of traffic signal•Traffic signal: Signalized system that manages traffic flow at an intersection.•Traffic signal T intersection: Traffic signal installed at a T intersection.•1/2 signal: Traffic signal that manages 2 directions of traffic flow.•1/4 signal:  Traffic signal that manages one full direction of traffic flow and one left turn movement in the opposite direction.•Fire signal: Traffic signal that is activated by emergency services.•Overhead Flasher: Pedestrian activated crossing system consisting of overhead and/or side mounted flashing amber beacons.•Pedestrian RRFB: Pedestrian Rectangular Rapid Flashing Beacon (RRFB) is a pedestrian activated crossing system consisting of side mounted flashing beacons that flash in an irregular manner.",
+    "fieldName" : "int_type",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62323001,
+    "width" : 163,
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 584819878,
+    "name" : "PEDBUTTONS",
+    "dataTypeName" : "text",
+    "description" : "This field describes whether or not the signal is equipped with pedestrian push buttons",
+    "fieldName" : "pedbuttons",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62323002,
+    "width" : 100,
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 584819879,
+    "name" : "PED_TIMER",
+    "dataTypeName" : "text",
+    "description" : "This field describes whether or not the signal is equipped with pedestrian countdown timers that show the duration of time left to finish crossing",
+    "fieldName" : "ped_timer",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62323005,
+    "width" : 100,
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 584819880,
+    "name" : "ACCESSIBLE_PEDESTRIAN_SIGNAL",
+    "dataTypeName" : "text",
+    "description" : "This field describes whether or not the signal has audible equipment installed to assist pedestrians with visual impairments",
+    "fieldName" : "accessible_pedestrian_signal",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62417719,
+    "width" : 216,
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "center"
+    }
+  }, {
+    "id" : 584819881,
+    "name" : "latitude",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "latitude",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62167602,
+    "width" : 130,
+    "format" : { }
+  }, {
+    "id" : 584819882,
+    "name" : "longitude",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "longitude",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 62167603,
+    "width" : 117,
+    "format" : { }
+  }, {
+    "id" : 584819887,
+    "name" : "Point",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "point",
+    "position" : 11,
+    "renderTypeName" : "point",
+    "tableColumnId" : 149894205,
+    "format" : { }
+  }, {
+    "id" : 584819884,
+    "name" : "Count",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "count",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 149755136,
+    "width" : 181,
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 584819885,
+    "name" : "MISTNO",
+    "dataTypeName" : "text",
+    "description" : "All associated traffic signal signs share this common identifier.",
+    "fieldName" : "mistno",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139549906,
+    "format" : { }
+  }, {
+    "id" : 584819886,
+    "name" : "UNITID",
+    "dataTypeName" : "text",
+    "description" : "Unique identifier",
+    "fieldName" : "unitid",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139549907,
+    "format" : { }
+  }, {
+    "id" : 584819888,
+    "name" : "City Quadrants",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'City Quadrants' (4a3i-ccfj) the point in column 'point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_4a3i_ccfj",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 149894206,
+    "computationStrategy" : {
+      "source_columns" : [ "point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_4a3i-ccfj",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 584819889,
+    "name" : "Community District Boundaries - 2021",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Community District Boundaries - 2021' (qeuu-piif) the point in column 'point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_qeuu_piif",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 149894207,
+    "computationStrategy" : {
+      "source_columns" : [ "point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_qeuu-piif",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 584819890,
+    "name" : "Ward Boundaries - 2021",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Ward Boundaries - 2021' (xxr9-iwz2) the point in column 'point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_xxr9_iwz2",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 149894208,
+    "computationStrategy" : {
+      "source_columns" : [ "point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_xxr9-iwz2",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "custom_fields" : {
+      "License/Attribution" : {
+        "License URL" : "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Additional Information" : {
+        "Source URL" : "http://www.calgary.ca/Transportation/Roads/Pages/Traffic/Traffic-signals-and-streetlights/Traffic-signals.aspx"
+      },
+      "Data Supplier" : {
+        "Organization" : "The City of Calgary",
+        "Business Unit" : "Mobility"
+      },
+      "Time/Date" : {
+        "Update Frequency" : "Daily"
+      },
+      "Geospatial Information" : {
+        "Map Projection" : "WGS84/Web Mercator",
+        "Dataset contains geospatial information" : "Yes"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "signals", "traffic", "traffic signals", "transportation", "safety" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "reviewed_utc": "2026-11-30T02:54:32.751101+00:00",
+  "reviewer": "Independent peer agent",
+  "passed": true,
+  "source_read": [
+    "census/geometry.py",
+    "census/handoff.py",
+    "census/source.py",
+    "scripts/verify_handoff.py"
+  ],
+  "executed": {
+    "command": ".runtime/venv/Scripts/python.exe scripts/verify_handoff.py --package evidence/native/authored-proposal-handoff.zip --report .runtime/peer-oracle.json",
+    "result": {
+      "passed": true,
+      "snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
+      "review_revision": 1,
+      "implementation_sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e",
+      "layer_counts": {
+        "roads": 19416,
+        "review_moves": 1,
+        "signals_source": 1822,
+        "road_nodes": 16269,
+        "signals_review": 1822
+      },
+      "road_vertices": 177602,
+      "projected_coordinate_and_length_comparisons": 381908,
+      "max_independent_utm_axis_error_m": 0.0004490390419960022,
+      "utm_tolerance_m": 0.001,
+      "dxf_entities_exactly_reconciled": 23061,
+      "nearest_signal_queries_exhaustively_checked": 36,
+      "all_publisher_record_hashes_and_attributes_checked": true,
+      "package_member_sha256": {
+        "handoff.gpkg": "ed8d325d5382c2eed1e17026689c71798e594becd08aa72cbb3ea8218ef26089",
+        "source-manifest.json": "49ef0be146b312c088767f8716cda6d589fb130a2f3d82fb3fd4a386df0a19f1",
+        "handoff.dxf": "5b0d0aa9fba51f4fee39f09406e10c5b464ab46863bb74e4069a149204cc5424",
+        "review.json": "f295a808d0168949351cc68a62caab9c26e7b3a32175b93f4e7287dd4c410c23",
+        "handoff.qgs": "8f91fcbdbf712114a64a36956bda947243b8ad520bc7af001b2d43086c26b7a9",
+        "crs.json": "bf8d019fc2954f8a56a930c9a95a4f5ef38a3d72c2300074579cfce07c661284",
+        "quality.json": "fb3ec66e02a84b43cd0077821ce154948a40d00d1505f0d79ab2dc4c26c6a072",
+        "manifest.json": "5bd86ca0cde10dcfe9369a0d2261cf41a7e1a8b0da91ba4df89a688bafd47df6"
+      },
+      "scope": "Independent raw publisher projection/identity, stdlib SQLite/WKB and ASCII DXF readers, NumPy segment projection, QGIS XML paths. No app helpers or GDAL/PROJ/GEOS/ezdxf imports.",
+      "limits": "Not survey validation, road routing, electrical connectivity, QGIS/AutoCAD GUI execution or field correction approval. UTM series agreement is bounded to 1 mm over this corpus; DXF-to-GPKG coordinate equality is exact.",
+      "verifier_sha256": "d1d502efdc80d9bc01840916e2a3cdc7d7566c34cf0ccd00750f99d19883f00c"
+    }
+  },
+  "findings": [],
+  "assessment": [
+    "The projection uses explicit longitude/latitude axis order and metric UTM zone 12N coordinates. Source positions remain separate from bounded authored proposals.",
+    "Nearest candidates are sorted by computed distance then numeric road ID within a bounded search radius; this is geometric proximity, not asset or routing connectivity. Exact-endpoint graph incidences do not join line crossings or bridge-separated roads.",
+    "Handoff units are metres; GeoPackage CRS, DXF units and mandatory CRS sidecar agree. Both source and review layers preserve source-record identities."
+  ],
+  "limits": [
+    "Executed the owner-authored independent verifier; it imports no application or GIS engine helpers. This is not a separately written second oracle.",
+    "Read numerical and export source; did not run GDAL export, application tests, server, browser, QGIS or AutoCAD.",
+    "The retained package includes one authored movement, hence 23,061 reconciled DXF entities. The earlier zero-movement example has 23,060.",
+    "The verifier exhaustively searches 36 signal locations, not all 1,822. Its endpoint check validates node count and incidences, not every component/near-gap classification.",
+    "Millimetre-scale agreement between two projections is not survey accuracy or approval of proposed asset changes."
+  ],
+  "source_sha256_lf": {
+    "census/geometry.py": "e350365d5b73e16ecb1a94b5ca0e3c8a3f8310e689a7be51586e6ea79056e5f3",
+    "census/handoff.py": "e9e2de951ee3235e7645dedd4f570a87b1a4a0e2f11b9132c85efa01d4729a46",
+    "census/source.py": "994a7174a01db7fb4c294a96d19c3b28c286c5c2a09c8537f2544af704ef4e63",
+    "scripts/verify_handoff.py": "d1d502efdc80d9bc01840916e2a3cdc7d7566c34cf0ccd00750f99d19883f00c"
+  }
+}

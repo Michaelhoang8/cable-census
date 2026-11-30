@@ -5,6 +5,12 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "check": "node --check core.js && node --check app.js && node --check worker.js"
+    "check": "node --check core.js && node --check app.js && node --check worker.js && node --check web/app.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "prettier": "3.7.4"
   }
 }

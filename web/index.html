@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cable Census · GIS handoff</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <a href="/" class="brand"
+        ><span class="brand-mark" aria-hidden="true">⊞</span> CABLE CENSUS</a
+      ><span class="subtitle">Calgary / municipal GIS</span>
+      <nav>
+        <button id="source-open" disabled>Source & CRS</button
+        ><button id="handoff-open" disabled>
+          GIS handoff <span id="package-count"></span></button
+        ><a href="/legacy/">Network study</a>
+      </nav>
+    </header>
+    <main>
+      <section class="command-bar" aria-label="Asset selection">
+        <form id="search-form">
+          <label for="search">Signal ID or road name</label>
+          <div class="search-row">
+            <input
+              id="search"
+              placeholder="e.g. 3 Avenue"
+              autocomplete="off"
+              disabled
+            /><button type="submit" disabled>Find</button>
+          </div>
+        </form>
+        <label class="queue-filter"
+          >Review queue<select id="filter" disabled>
+            <option value="all">All 1,822 signals</option>
+            <option value="distant_major_road">
+              More than 25 m from a major road
+            </option>
+            <option value="near_equal_candidates">
+              Near-equal road candidates
+            </option>
+            <option value="missing_equipment_attribute">
+              Missing equipment attributes
+            </option>
+            <option value="reviewed">Saved review decisions</option>
+          </select></label
+        >
+        <div class="queue-navigation">
+          <button id="previous" aria-label="Previous signal" disabled>
+            Previous</button
+          ><output id="queue-count">Loading source</output
+          ><button id="next" aria-label="Next signal" disabled>Next</button>
+        </div>
+      </section>
+      <div id="search-results" class="search-results" hidden></div>
+      <div class="status-bar">
+        <p id="status" role="status" aria-live="polite">
+          Verifying the frozen publisher snapshot…
+        </p>
+        <span id="revision">Review revision —</span
+        ><button id="reload" disabled>Reload saved review</button>
+      </div>
+      <section class="maps" aria-label="Linked source and review maps">
+        <article class="map-panel">
+          <div class="map-heading">
+            <h1>Publisher location</h1>
+            <span class="source-dot">Original</span>
+          </div>
+          <div class="map-wrap">
+            <canvas
+              id="source-map"
+              tabindex="0"
+              aria-label="Publisher map. Drag to pan; arrow keys pan, plus and minus zoom."
+            ></canvas>
+            <div class="map-corner">
+              <span id="source-coordinates"></span
+              ><span>WGS 84 / UTM 12N · metres</span>
+            </div>
+            <div class="zoom-controls">
+              <button id="zoom-in" aria-label="Zoom both maps in">+</button
+              ><button id="zoom-out" aria-label="Zoom both maps out">−</button
+              ><button id="recenter">Fit selected</button>
+            </div>
+          </div>
+        </article>
+        <article class="map-panel reviewed">
+          <div class="map-heading">
+            <h2>Review layer</h2>
+            <span id="review-marker" class="review-dot"
+              >Publisher location</span
+            >
+          </div>
+          <div class="map-wrap">
+            <canvas
+              id="review-map"
+              tabindex="0"
+              aria-label="Review map. Linked pan and zoom with the source map."
+            ></canvas>
+            <div class="map-corner">
+              <span id="review-coordinates"></span
+              ><span id="movement">No coordinate proposal</span>
+            </div>
+            <div class="map-legend">
+              <span class="legend-road">Major road</span
+              ><span class="legend-asset">Signal</span
+              ><span class="legend-proposal">Authored proposal</span>
+            </div>
+          </div>
+        </article>
+      </section>
+      <div class="map-footer">
+        <span id="map-status">Local source geometry</span
+        ><span>Shared scale <strong id="scale"></strong></span
+        ><span>Proximity is context, not confirmed connectivity.</span>
+      </div>
+      <div class="selected-strip">
+        <div>
+          <span id="selected-number">Signal</span
+          ><strong id="selected-name">Loading source</strong>
+        </div>
+        <button
+          id="review-toggle"
+          aria-expanded="false"
+          aria-controls="inspection"
+          disabled
+        >
+          Review selected asset
+        </button>
+      </div>
+      <section
+        id="inspection"
+        class="inspection"
+        aria-labelledby="asset-heading"
+        hidden
+      >
+        <div class="asset-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" id="asset-id">Signal asset</p>
+              <h2 id="asset-heading">Loading source</h2>
+            </div>
+            <button id="record-open" disabled>Source record</button>
+          </div>
+          <div id="flags" class="flags"></div>
+          <form id="decision-form">
+            <div class="decision-row">
+              <label
+                >Review decision<select id="decision" disabled>
+                  <option value="unreviewed">Not reviewed</option>
+                  <option value="needs_check">Needs field check</option>
+                  <option value="keep">Keep publisher location</option>
+                  <option value="propose">Propose review coordinate</option>
+                </select></label
+              ><span id="draft-state">Saved layer</span>
+            </div>
+            <div id="proposal-inputs" hidden>
+              <div class="coordinate-inputs">
+                <label
+                  >Easting · m<input
+                    id="easting"
+                    type="number"
+                    step="any"
+                    min="100000"
+                    max="1000000" /></label
+                ><label
+                  >Northing · m<input
+                    id="northing"
+                    type="number"
+                    step="any"
+                    min="5000000"
+                    max="6000000"
+                /></label>
+              </div>
+              <div class="proposal-actions">
+                <button type="button" id="nudge">Add 5 m east</button
+                ><button type="button" id="preview-proposal">
+                  Inspect proposal</button
+                ><span>Maximum 100 m from source</span>
+              </div>
+            </div>
+            <label class="note-label"
+              >Review note<textarea
+                id="note"
+                rows="2"
+                maxlength="1000"
+                placeholder="Field evidence or reason for this review"
+                disabled
+              ></textarea>
+            </label>
+            <div class="save-row">
+              <button type="submit" id="save" disabled>Save review</button
+              ><button type="button" id="discard" disabled>Discard draft</button
+              ><span>Source coordinates stay unchanged.</span>
+            </div>
+          </form>
+        </div>
+        <div class="candidate-panel">
+          <div class="section-heading">
+            <h2>Nearest major-road candidates</h2>
+            <span id="gap-caption">Source geometry</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Segment / road</th>
+                  <th scope="col">Gap</th>
+                  <th scope="col">Geometry QA</th>
+                </tr>
+              </thead>
+              <tbody id="candidates"></tbody>
+            </table>
+          </div>
+          <p class="scope-note">
+            Only the published major-road network is included. Local streets and
+            grade separation are not inferred. Candidate gaps use
+            two-dimensional projected geometry.
+          </p>
+          <details>
+            <summary>Endpoint topology</summary>
+            <div id="topology"></div>
+          </details>
+        </div>
+      </section>
+    </main>
+    <dialog id="source-dialog" aria-labelledby="source-title">
+      <div class="dialog-heading">
+        <h2 id="source-title">Source & coordinate system</h2>
+        <button data-close>Close</button>
+      </div>
+      <div id="source-content"></div>
+    </dialog>
+    <dialog id="record-dialog" aria-labelledby="record-title">
+      <div class="dialog-heading">
+        <h2 id="record-title">Publisher record</h2>
+        <button data-close>Close</button>
+      </div>
+      <p id="record-hash" class="hash"></p>
+      <p>
+        Decoded publisher fields. Original response pages and hashes are
+        retained in the repository.
+      </p>
+      <pre id="record-content"></pre>
+    </dialog>
+    <dialog id="handoff-dialog" aria-labelledby="handoff-title">
+      <div class="dialog-heading">
+        <h2 id="handoff-title">GIS / CAD handoff</h2>
+        <button data-close>Close</button>
+      </div>
+      <p>
+        Publish an immutable package of the saved review revision. Unsaved map
+        proposals are excluded.
+      </p>
+      <ul class="package-list">
+        <li>
+          <strong>GeoPackage</strong
+          ><span
+            >Source signals, review signals, roads, exact endpoint nodes,
+            proposal moves</span
+          >
+        </li>
+        <li>
+          <strong>DXF R2013</strong
+          ><span>Metre coordinates, separate layers, source IDs in XDATA</span>
+        </li>
+        <li>
+          <strong>QGIS project</strong
+          ><span
+            >Relative layer paths. Prepared for import; QGIS UI not
+            executed.</span
+          >
+        </li>
+        <li>
+          <strong>Review + provenance</strong
+          ><span
+            >Source manifest, CRS sidecar, decisions and SHA-256 file
+            inventory</span
+          >
+        </li>
+      </ul>
+      <button id="publish">Build saved revision</button>
+      <p id="publish-status" role="status"></p>
+      <div id="publications"></div>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

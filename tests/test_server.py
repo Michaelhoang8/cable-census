@@ -11,12 +11,16 @@ class StaticServerTests(unittest.TestCase):
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
-            for path, expected in [('/', 200), ('/worker.js', 200), ('/core.js', 200), ('/.git/config', 404), ('/../run.py', 404)]:
+            for path, expected in [('/', 200), ('/worker.js', 200), ('/core.js', 200), ('/style.css', 200), ('/fonts/epilogue.ttf', 200), ('/fonts/cousine.ttf', 200), ('/.git/config', 404), ('/../run.py', 404)]:
                 connection = HTTPConnection(*server.server_address, timeout=3)
                 connection.request('GET', path)
                 response = connection.getresponse()
                 self.assertEqual(response.status, expected)
-                self.assertEqual(len(response.read()), int(response.headers['Content-Length']))
+                body = response.read()
+                self.assertEqual(len(body), int(response.headers['Content-Length']))
+                if path == '/style.css':
+                    self.assertIn(b'color-scheme: dark', body)
+                    self.assertIn(b'font-family: Epilogue', body)
                 self.assertIn("connect-src 'none'", response.headers['Content-Security-Policy'])
                 connection.close()
             connection = HTTPConnection(*server.server_address, timeout=3)

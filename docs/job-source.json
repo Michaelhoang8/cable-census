@@ -1,0 +1,32 @@
+{
+  "employer": "Greater Sudbury Utilities",
+  "role": "GIS Technician",
+  "location": "Sudbury, Ontario, Canada",
+  "url": "https://gsuinc.ca/wp-content/uploads/2026/06/1-GIS-Technician-Posting-External-2026-06-15.pdf",
+  "verified_at_utc": "2026-11-30T01:50:02.825340+00:00",
+  "status": "Historical recent role: stated closing date July 7, 2026, 16:30; not represented as currently open.",
+  "date_scope": "June 15, 2026 appears in the primary PDF filename; original publication date not independently established.",
+  "primary_pdf_bytes": 147046,
+  "primary_pdf_sha256": "6f132a02546eefc192b3f94d7a70856010fca7c6397bc4936f406a5c457e139b",
+  "retention": "Primary PDF inspected; only metadata and factual paraphrase retained, not a raw employer-response archive.",
+  "experience": "GIS/geomatics-related technical diploma and two years GIS/CAD experience; utility and field knowledge also requested.",
+  "mapping": [
+    {
+      "duty": "Maintain utility geospatial databases",
+      "demonstration": "Immutable source imports, strict asset IDs and versioned review decisions in a local GIS handoff workflow."
+    },
+    {
+      "duty": "Integrate CAD and GIS data",
+      "demonstration": "Actual GeoPackage and metre-based DXF exports, independent round-trip inspection and an import-ready QGIS project."
+    },
+    {
+      "duty": "Support field/asset data with attention to detail",
+      "demonstration": "Source-linked geometry quality prompts, contextual nearest-road candidates and explicitly authored coordinate proposals."
+    }
+  ],
+  "limits": [
+    "Public traffic signals and major roads are municipal demonstration data, not the employer utility network.",
+    "No electrical connectivity, cadastral/title searches, high-accuracy survey, GNSS fieldwork, ArcGIS/AutoCAD licence or professional qualification is claimed.",
+    "QGIS project files are import-ready; actual QGIS UI execution is not claimed."
+  ]
+}
