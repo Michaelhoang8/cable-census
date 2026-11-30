@@ -13,7 +13,18 @@ function client() {
       nodes.set(id, {
         textContent: "",
         innerHTML: "",
-        addEventListener() {},
+        _value: "",
+        get value() {
+          return this._value;
+        },
+        set value(value) {
+          this._value = String(value);
+        },
+        listeners: {},
+        classList: { toggle() {} },
+        addEventListener(type, callback) {
+          this.listeners[type] = callback;
+        },
       });
     return nodes.get(id);
   }
@@ -109,4 +120,99 @@ test("an unrelated completed publication leaves the active build message", async
     c.node("publish-status").textContent,
     "Building another handoff",
   );
+});
+
+function inspection(movement) {
+  return {
+    source_xy: [100, 200],
+    review_xy: [100 + movement, 200],
+    movement_m: movement,
+    flags: [],
+    candidates: [],
+  };
+}
+
+function geometryClient() {
+  const c = client(),
+    requests = [];
+  c.context.initialAnalysis = inspection(0);
+  c.context.inspectApi = (path, body) => {
+    assert.equal(path, "/api/inspect");
+    return new Promise((resolve, reject) => {
+      requests.push({ body, resolve, reject });
+    });
+  };
+  c.run(`
+    selected = "fixture-signal";
+    asset = {};
+    ready = true;
+    meta = {signals: [{id: selected, name: "Controlled fixture"}]};
+    analysis = initialAnalysis;
+    api = inspectApi;
+    drawMaps = () => {};
+  `);
+  c.node("decision").value = "propose";
+  c.node("easting").value = "100";
+  c.node("northing").value = "200";
+  c.run("renderAnalysis()");
+  return { ...c, requests };
+}
+
+test("typing a note preserves the pending nudge inspection", async () => {
+  const c = geometryClient();
+  const pending = c.node("nudge").onclick();
+  assert.deepEqual(Array.from(c.requests[0].body.proposed), [105, 200]);
+  c.node("note").value = "Authored note entered while the response is pending";
+  c.node("note").listeners.input();
+  c.requests[0].resolve(inspection(5));
+  await pending;
+  assert.match(c.node("movement").textContent, /^5\.00 m/);
+  assert.equal(c.run("analysis.movement_m"), 5);
+  assert.equal(c.run("dirty"), true);
+  assert.equal(
+    c.node("note").value,
+    "Authored note entered while the response is pending",
+  );
+});
+
+test("a newer coordinate edit invalidates the older inspection", async () => {
+  const c = geometryClient();
+  const pending = c.node("nudge").onclick();
+  c.node("easting").value = "115";
+  c.node("easting").listeners.input();
+  c.requests[0].resolve(inspection(5));
+  await pending;
+  assert.equal(c.node("easting").value, "115");
+  assert.equal(c.run("analysis.movement_m"), 0);
+  assert.equal(
+    c.node("draft-state").textContent,
+    "Uninspected coordinate draft",
+  );
+  assert.match(c.node("status").textContent, /Inspect proposal/);
+});
+
+test("out-of-order nudge responses cannot replace the newest geometry", async () => {
+  const c = geometryClient();
+  const first = c.node("nudge").onclick();
+  const second = c.node("nudge").onclick();
+  c.requests[1].resolve(inspection(10));
+  await second;
+  c.requests[0].resolve(inspection(5));
+  await first;
+  assert.equal(c.run("analysis.movement_m"), 10);
+  assert.match(c.node("movement").textContent, /^10\.00 m/);
+});
+
+test("changing the decision fences the pending proposal inspection", async () => {
+  const c = geometryClient();
+  const first = c.node("nudge").onclick();
+  c.node("decision").value = "keep";
+  const second = c.node("decision").onchange();
+  assert.equal(c.requests[1].body.proposed, null);
+  c.requests[1].resolve(inspection(0));
+  await second;
+  c.requests[0].resolve(inspection(5));
+  await first;
+  assert.equal(c.run("analysis.movement_m"), 0);
+  assert.equal(c.node("movement").textContent, "Publisher coordinate retained");
 });

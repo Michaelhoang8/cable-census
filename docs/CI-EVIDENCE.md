@@ -9,3 +9,9 @@ The browser saved an explicitly authored 5 m east proposal, built a real GIS han
 The [22.04-second MP4](../evidence/ci/46346174202/browser-workflow.mp4) is a compatibility conversion of the original main-tab WebM, with all 551 frames, the original 800 x 554 recording dimensions and frame presentation times preserved. Both files fully decoded without errors. The [conversion receipt](../evidence/ci/46346174202/video-conversion.json) gives hashes and exact checks. The original 1.56-second companion-tab WebM is retained separately; the recordings were not spliced. Still screenshots were captured at the original page sizes, independently of the recorder size.
 
 The hosted temporary SQLite workspace was not uploaded. The actual browser ZIP, native qualification exports, raw job output, trace and recordings are retained. QGIS and AutoCAD desktop execution remains outside this project's evidence.
+
+## Note-edit race follow-up
+
+[The retention rerun](https://github.com/Michaelhoang8/cable-census/actions/runs/46346652784) passed both native jobs but exposed an intermittent client race before the first save: typing the note invalidated a pending coordinate preview. Its five original browser artifact files, including the partial recording and failure trace, are retained under `evidence/ci/46346652784`. They are not presented as a complete workflow.
+
+The [follow-up receipt](../evidence/note-inspection-race-followup.json) records a deterministic regression against the preserved old client and the correction. Note edits now preserve geometric requests; coordinate and decision edits still reject obsolete results. The unchanged hosted workflow will verify the corrected client after publication.

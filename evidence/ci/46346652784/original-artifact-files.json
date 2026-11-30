@@ -1,0 +1,30 @@
+{
+  "scope": "Exact extracted bytes from the SHA256-verified failed browser artifact.",
+  "files": [
+    {
+      "path": "actual-browser-workflow/failure.png",
+      "bytes": 190801,
+      "sha256": "82479479173c18bd3313c78d496d1f022039ecba6b325317a8650fb1146d3bc7"
+    },
+    {
+      "path": "actual-browser-workflow/overview.png",
+      "bytes": 128291,
+      "sha256": "4920e46123b7fb175fc55204732afbd2796ffe111cb83e99196f7a925044dda3"
+    },
+    {
+      "path": "actual-browser-workflow/server.log",
+      "bytes": 37,
+      "sha256": "0f193b8ccd1e59933dab038c8588b40b6d008268ffc34afd6ea8794517ff113e"
+    },
+    {
+      "path": "actual-browser-workflow/trace.zip",
+      "bytes": 1910684,
+      "sha256": "dc8c2f0e9cca40d1f772daa6128cc04a40a486ebeec2f6fc837526eec386bd98"
+    },
+    {
+      "path": "actual-browser-workflow/video/96b98a3e462082ec9276344371288e70.webm",
+      "bytes": 429903,
+      "sha256": "b741c50dd171991ff3be1f5c59cefef7cf1fcb4a483347f4f483ce5d945395e3"
+    }
+  ]
+}

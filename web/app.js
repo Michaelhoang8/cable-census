@@ -610,13 +610,13 @@ $("search-results").onclick = (event) => {
 };
 $("decision").onchange = () => {
   markDraft();
-  previewProposal();
+  return previewProposal();
 };
 for (const id of ["note", "easting", "northing"])
   $(id).addEventListener("input", () => {
     markDraft();
-    ++previewEpoch;
     if (id !== "note") {
+      ++previewEpoch;
       $("draft-state").textContent = "Uninspected coordinate draft";
       message(
         "Coordinate inputs changed; Inspect proposal to update the review map.",
@@ -626,7 +626,7 @@ for (const id of ["note", "easting", "northing"])
 $("nudge").onclick = () => {
   $("easting").value = Number($("easting").value) + 5;
   markDraft();
-  previewProposal();
+  return previewProposal();
 };
 $("preview-proposal").onclick = previewProposal;
 $("discard").onclick = () => {

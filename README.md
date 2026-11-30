@@ -62,6 +62,8 @@ The [actual browser download](evidence/browser-handoff.zip) contains a clearly l
 
 These are captures of the actual local application. The [capture manifest](docs/screenshots/manifest.json) binds each image to the client version and records the status-message fix made during browser review. The [browser session](evidence/browser-session.json) distinguishes observed interactions, authored proposals and independent download checks.
 
+The later [note/inspection race correction](evidence/note-inspection-race-followup.json) preserves these captures and their exact client bindings. It changes asynchronous draft ownership, with no map, source-data or native-export change.
+
 ![Linked publisher and review maps](docs/screenshots/overview.jpg)
 
 <details>

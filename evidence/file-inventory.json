@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-11-30T03:21:57.991075+00:00",
+  "generated_at_utc": "2026-11-30T03:29:25.091783+00:00",
   "scope": "Exact current deliverable working-tree bytes. No Git-filtered or hosted-execution claim; the inventory excludes itself and documented local dependency/runtime directories.",
   "files": {
     ".gitattributes": {
-      "bytes": 712,
-      "sha256": "559f6f6ede9267bdbda0b8e90d46191e670d9662fea72d57adcbe423fe656b33"
+      "bytes": 750,
+      "sha256": "82124880006df893fc44704373a1a8d3f3d83fa744398664d32c2acbb0fa5ff0"
     },
     ".github/workflows/test.yml": {
       "bytes": 2304,
@@ -64,8 +64,8 @@
       "sha256": "39438f26bc0dd1704d8248e3ad95f923eddcea8f807329847e522a9eeb36fe66"
     },
     "docs/CI-EVIDENCE.md": {
-      "bytes": 1991,
-      "sha256": "6a94a7f55557e7a681f0c7151293ddb1861e4fe9e169d2c01dbf858f6c20e63d"
+      "bytes": 2794,
+      "sha256": "ca3a09ab056a05030822b9e804257aa83f9845ba6c697fbb841fddad94fbcdfa"
     },
     "docs/CONTRACT.md": {
       "bytes": 3332,
@@ -148,8 +148,8 @@
       "sha256": "7cc3bca12112b02716330f330d749566722e7e6abeae9205819ed19952d9596c"
     },
     "docs/VALIDATION.md": {
-      "bytes": 5693,
-      "sha256": "f9330b78d6443b324aac8f89c8b8c9610b2cd5ec59c346fb9ec65d2c608af1e6"
+      "bytes": 6634,
+      "sha256": "5915c0e68a24664b84cd0df43ee72e612c5877889bd602e57cca4e3ebc1bcda0"
     },
     "docs/workbench.png": {
       "bytes": 58768,
@@ -307,9 +307,37 @@
       "bytes": 1989,
       "sha256": "aa6b1e838f18f291e38a1350afe4d67fd39bdeafe2990495997f24f9df1a89dc"
     },
+    "evidence/ci/46346652784/actual-browser-workflow/failure.png": {
+      "bytes": 190801,
+      "sha256": "82479479173c18bd3313c78d496d1f022039ecba6b325317a8650fb1146d3bc7"
+    },
+    "evidence/ci/46346652784/actual-browser-workflow/overview.png": {
+      "bytes": 128291,
+      "sha256": "4920e46123b7fb175fc55204732afbd2796ffe111cb83e99196f7a925044dda3"
+    },
+    "evidence/ci/46346652784/actual-browser-workflow/server.log": {
+      "bytes": 37,
+      "sha256": "0f193b8ccd1e59933dab038c8588b40b6d008268ffc34afd6ea8794517ff113e"
+    },
+    "evidence/ci/46346652784/actual-browser-workflow/trace.zip": {
+      "bytes": 1910684,
+      "sha256": "dc8c2f0e9cca40d1f772daa6128cc04a40a486ebeec2f6fc837526eec386bd98"
+    },
+    "evidence/ci/46346652784/actual-browser-workflow/video/96b98a3e462082ec9276344371288e70.webm": {
+      "bytes": 429903,
+      "sha256": "b741c50dd171991ff3be1f5c59cefef7cf1fcb4a483347f4f483ce5d945395e3"
+    },
+    "evidence/ci/46346652784/original-artifact-files.json": {
+      "bytes": 993,
+      "sha256": "bd87f9cdb6602a86f9e4fd8067a58b09549ec4cfbe2c683e8443eb131df1b4c5"
+    },
+    "evidence/ci/46346652784/run.json": {
+      "bytes": 12199,
+      "sha256": "722249ae6db25df67b06c663f2380628184c705c1bacce05e7ca42752927d72b"
+    },
     "evidence/local-checks.json": {
-      "bytes": 4629,
-      "sha256": "45f62b5f9a76368df0c2ef0d45c4dd6d3b17b9218358c004017422d2964be9e5"
+      "bytes": 5615,
+      "sha256": "40969d42f9f803c26d7357a6db897e44e6c942fccc71294a997aa7e70aa91311"
     },
     "evidence/native/authored-proposal-handoff.zip": {
       "bytes": 8314906,
@@ -335,6 +363,10 @@
       "bytes": 543,
       "sha256": "be303e650a796f375487e024fa15c9f080071ea5c57dcfaef9f81094eb6d325f"
     },
+    "evidence/note-inspection-race-followup.json": {
+      "bytes": 2290,
+      "sha256": "9ad74a285357881407f99c551e1bd822745739e091f3b370172dfe5a5bebb690"
+    },
     "evidence/numerical-review.json": {
       "bytes": 4317,
       "sha256": "d3ec0d81b005a5864db6eec33389a9d02221dd5398c8f72b633789618e03207c"
@@ -342,6 +374,10 @@
     "evidence/ownership-review.json": {
       "bytes": 2688,
       "sha256": "cd621fb7d26e95e482b3a3c0dd4f6aaaefafd4152de93a585479f0683f4a12d6"
+    },
+    "evidence/ui-before-note-race.js": {
+      "bytes": 28977,
+      "sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be"
     },
     "evidence/ui-before-terminal-status.js": {
       "bytes": 28032,
@@ -364,8 +400,8 @@
       "sha256": "aeb5391418493ebe53fe2e09740d6928242d3fd4c47b2258915447acbd81ceb8"
     },
     "README.md": {
-      "bytes": 8282,
-      "sha256": "f209d7a654010779cf1bc6ea66acf1d415cd1d87ecbe30d21285666bff68aa98"
+      "bytes": 8521,
+      "sha256": "25e2e1c014e4090e29c579a7a9c2adc5d1b66db0c1d625141a6458956817f269"
     },
     "requirements.txt": {
       "bytes": 168,
@@ -488,12 +524,12 @@
       "sha256": "8f961d42c5cb13b641b68a3a7f33bd682250ecd42d41e32e169780050dd929db"
     },
     "tests/ui-state.test.js": {
-      "bytes": 3832,
-      "sha256": "feb0e2c70d8c103e15cb9c6f1f000d9e88f864134959c57fc65b966490cfbc86"
+      "bytes": 7172,
+      "sha256": "ef74f32c504607e84743040fe661aeeb690a06d0ab5c36c1971c34276579ce4a"
     },
     "web/app.js": {
-      "bytes": 28977,
-      "sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be"
+      "bytes": 28993,
+      "sha256": "11df4be605f71bbe9adba8c18aed0a1c7da0b17a616d61f9f22adfb9b4b22671"
     },
     "web/fonts/cousine-OFL.txt": {
       "bytes": 4387,
@@ -532,6 +568,6 @@
       "sha256": "13f2628d6085daacc98a32887fe7e476dfb3f8c3550bb8cbdc79acfa1fe72f26"
     }
   },
-  "file_count": 132,
-  "total_bytes": 53528185
+  "file_count": 141,
+  "total_bytes": 56238723
 }
