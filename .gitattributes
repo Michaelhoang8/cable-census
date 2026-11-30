@@ -17,3 +17,6 @@ docs/job-source.json -text -whitespace
 docs/LEGACY.md -text -whitespace
 run.py -text -whitespace
 tests/test_server.py -text -whitespace
+
+# Keep hosted native output, trace, and recordings byte-for-byte.
+evidence/ci/** -text -whitespace

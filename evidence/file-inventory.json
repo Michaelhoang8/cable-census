@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-11-30T03:17:21.503020+00:00",
+  "generated_at_utc": "2026-11-30T03:21:57.991075+00:00",
   "scope": "Exact current deliverable working-tree bytes. No Git-filtered or hosted-execution claim; the inventory excludes itself and documented local dependency/runtime directories.",
   "files": {
     ".gitattributes": {
-      "bytes": 612,
-      "sha256": "e18d42d6f64cc3527b894253dc81acb2c98269d82d93606c386c43199473f508"
+      "bytes": 712,
+      "sha256": "559f6f6ede9267bdbda0b8e90d46191e670d9662fea72d57adcbe423fe656b33"
     },
     ".github/workflows/test.yml": {
       "bytes": 2304,
@@ -62,6 +62,10 @@
     "docs/ARCHITECTURE.md": {
       "bytes": 2573,
       "sha256": "39438f26bc0dd1704d8248e3ad95f923eddcea8f807329847e522a9eeb36fe66"
+    },
+    "docs/CI-EVIDENCE.md": {
+      "bytes": 1991,
+      "sha256": "6a94a7f55557e7a681f0c7151293ddb1861e4fe9e169d2c01dbf858f6c20e63d"
     },
     "docs/CONTRACT.md": {
       "bytes": 3332,
@@ -167,6 +171,142 @@
       "bytes": 6449,
       "sha256": "ffa81e46aae6e4a9ac43d27fbc6d86af636055102b2d9968dc4b5907200572d3"
     },
+    "evidence/ci/46346174202/actual-browser-workflow/browser-handoff.zip": {
+      "bytes": 8260576,
+      "sha256": "a8bdd161130b2596032356af53cf1f4ff3848cfd1c6d6921720354690430592c"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/checks.json": {
+      "bytes": 629,
+      "sha256": "b5779813157c6c5086ddb4641de726e0b31b95c90524a0deca807b130628469e"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/conflict.png": {
+      "bytes": 179524,
+      "sha256": "d1c573bd046da8add3bc08751ea0fb3143e4b750d3a3101309939a2ac181c987"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/handoff-verification.json": {
+      "bytes": 1956,
+      "sha256": "27acc83b21903974f88c03cbaddc425c0ef7b0bd824168a7964bf498e4367adc"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/handoff.png": {
+      "bytes": 149201,
+      "sha256": "9bd9ae9d08ea20f6b46940f62ac617058cb7c4073d3337d0cd255782a08e7727"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/inspection-failure.png": {
+      "bytes": 182769,
+      "sha256": "4b8b5be480c844057a3b5036b01ffa2dbf87101555ff3dc77e7b26b545de4ad4"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/legacy.png": {
+      "bytes": 110437,
+      "sha256": "4ecb7de5ea1f7a1c7d9b08d0ace6b0f04b40590ca9cad5b14a9556c131689b18"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/mobile.png": {
+      "bytes": 84353,
+      "sha256": "188a00f53aea431078511fd97327cf05d774c0212eba2e1f06b5a4bad189d4cb"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/overview.png": {
+      "bytes": 128291,
+      "sha256": "4920e46123b7fb175fc55204732afbd2796ffe111cb83e99196f7a925044dda3"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/proposal.png": {
+      "bytes": 192514,
+      "sha256": "8d20de45a55781d55e02f8d043617b207417c9f3cd0585d3bbba4e944f6b426e"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/reload-failure.png": {
+      "bytes": 179015,
+      "sha256": "b7ef91daea154f03b1f98175d1fdea355d1968b4f62ed26c45b016777edcbac1"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/server.log": {
+      "bytes": 37,
+      "sha256": "d2026b32c4849f020ea9ebd5d68c9125af41794b62b1b691a43ada2084e72177"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/trace.zip": {
+      "bytes": 3887578,
+      "sha256": "98e623e71317e1a0c366e3319c37d97dae8a6d974d502295d36a721c4397bb8e"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/video/3747b21c58e0792069f7acb35f1d54c7.webm": {
+      "bytes": 915321,
+      "sha256": "afa96e755c0731c1ad38bcda7738fb928251a7bf6494fd92f8b40d6f0be3563d"
+    },
+    "evidence/ci/46346174202/actual-browser-workflow/video/565f78104e6b1467e85449c7c6592b70.webm": {
+      "bytes": 111746,
+      "sha256": "27aea06c1c6ffe591c4df5db83e462ab8f05b67b4d14c398c35a0a65cc25f93b"
+    },
+    "evidence/ci/46346174202/browser-download-recheck.json": {
+      "bytes": 1989,
+      "sha256": "1c5c6f9060069605710134d592d99102d346c92889d3b4518f4c4c19596857cd"
+    },
+    "evidence/ci/46346174202/browser-workflow.mp4": {
+      "bytes": 910748,
+      "sha256": "60ac96375ebf9123b0333a6016df9380b4ca9d80ba54e026ac677b5a3a0bb3ef"
+    },
+    "evidence/ci/46346174202/linux-native-recheck.json": {
+      "bytes": 1989,
+      "sha256": "a507ab8d972c89d41811c1569d4742b207c7723f076fced95bba75c257556e2e"
+    },
+    "evidence/ci/46346174202/native-ubuntu-24.04/authored-proposal-handoff.zip": {
+      "bytes": 8260463,
+      "sha256": "c512d2e05c952ab8b24920ee56deb4abbb15b4ee3766ff10026938ceb251e361"
+    },
+    "evidence/ci/46346174202/native-ubuntu-24.04/independent-verification.json": {
+      "bytes": 1956,
+      "sha256": "cfd3c636eafcad3a3b9d44494db646d73f4d10a0c109486dfe6e8111d35479f0"
+    },
+    "evidence/ci/46346174202/native-ubuntu-24.04/owner-loss.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/ci/46346174202/native-ubuntu-24.04/publication.json": {
+      "bytes": 1296,
+      "sha256": "e13ab93fa5203a6573e76a5e698edd79d345ce81cff77999cb73407075288ad4"
+    },
+    "evidence/ci/46346174202/native-ubuntu-24.04/qualification.json": {
+      "bytes": 2196,
+      "sha256": "3bf9b0eb8478f2fb5a30a1243de442ed0aae73d7b3f029e377064232af4a475e"
+    },
+    "evidence/ci/46346174202/native-ubuntu-24.04/rejected-method.log": {
+      "bytes": 494,
+      "sha256": "2cf3fbcfbb26c331a43f21e783193565bc69edd959ae6d8692fc7669fe5f0f71"
+    },
+    "evidence/ci/46346174202/native-windows-2022/authored-proposal-handoff.zip": {
+      "bytes": 8314906,
+      "sha256": "8fc02ceb0161a5001bf2ccddc3cdfc3918c006fc75ec1fbb5c520f5850d0f70c"
+    },
+    "evidence/ci/46346174202/native-windows-2022/independent-verification.json": {
+      "bytes": 1989,
+      "sha256": "280dac9e87464f927e33f848c811d924a7e4285a7d513a52b506f8427ec73a62"
+    },
+    "evidence/ci/46346174202/native-windows-2022/owner-loss.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/ci/46346174202/native-windows-2022/publication.json": {
+      "bytes": 1296,
+      "sha256": "c4ed6877436d30972ca287f830f1e81b08d3927bff3690aeb42ceb56054dad9a"
+    },
+    "evidence/ci/46346174202/native-windows-2022/qualification.json": {
+      "bytes": 2259,
+      "sha256": "1cd1fb7019e87c0fea4034c534c35da42207e52078aeaf31555f5371e94d1bcb"
+    },
+    "evidence/ci/46346174202/native-windows-2022/rejected-method.log": {
+      "bytes": 477,
+      "sha256": "739258b44a51480d5c4f2dcca38141c19d630671c1e86041e1628b97d620e8a9"
+    },
+    "evidence/ci/46346174202/original-artifact-files.json": {
+      "bytes": 4940,
+      "sha256": "83ee252c974a6f2bf38b365639a643702451139e64768ac1ad23de26fc643b0a"
+    },
+    "evidence/ci/46346174202/run.json": {
+      "bytes": 12598,
+      "sha256": "a76e56156543d13faea991f183afa5aa6f5ffee7ec0481a9dfd57ccba13c5de2"
+    },
+    "evidence/ci/46346174202/video-conversion.json": {
+      "bytes": 8311,
+      "sha256": "cb36e8a4fc1b7bc3600a09e7d12b14fd15cdac42426e8160b687134ddc7d6225"
+    },
+    "evidence/ci/46346174202/windows-native-recheck.json": {
+      "bytes": 1989,
+      "sha256": "aa6b1e838f18f291e38a1350afe4d67fd39bdeafe2990495997f24f9df1a89dc"
+    },
     "evidence/local-checks.json": {
       "bytes": 4629,
       "sha256": "45f62b5f9a76368df0c2ef0d45c4dd6d3b17b9218358c004017422d2964be9e5"
@@ -224,8 +364,8 @@
       "sha256": "aeb5391418493ebe53fe2e09740d6928242d3fd4c47b2258915447acbd81ceb8"
     },
     "README.md": {
-      "bytes": 7843,
-      "sha256": "61e1bcf7a76088c9b2998e5e2ca0eb76f3594dd06852c8b068db58c2ac4713b0"
+      "bytes": 8282,
+      "sha256": "f209d7a654010779cf1bc6ea66acf1d415cd1d87ecbe30d21285666bff68aa98"
     },
     "requirements.txt": {
       "bytes": 168,
@@ -392,6 +532,6 @@
       "sha256": "13f2628d6085daacc98a32887fe7e476dfb3f8c3550bb8cbdc79acfa1fe72f26"
     }
   },
-  "file_count": 97,
-  "total_bytes": 21611812
+  "file_count": 132,
+  "total_bytes": 53528185
 }

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Real source geometry initialized with a collapsed contextual editor",
+    "Actual coordinate inspection and revision-fenced review save",
+    "Native browser ZIP download independently reconciled to raw publisher source",
+    "Actual two-tab stale save rejected without clearing the draft",
+    "Authored HTTP faults preserve known committed revision and failed-reload evidence",
+    "Mobile map geometry and preserved native legacy optimizer boot"
+  ],
+  "browser_errors": [],
+  "scope": "Actual Chromium plus real local GIS process and native artifact download, executed by hosted CI."
+}

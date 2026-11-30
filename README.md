@@ -2,7 +2,7 @@
 
 Review Calgary traffic-signal locations against the city's published major-road geometry, record explicit decisions, and publish a versioned GIS/CAD handoff. Linked maps keep the publisher location and the authored review layer separate.
 
-**1,822 signals · 19,416 road segments · 177,602 original road vertices.** No invented utility assets, electrical connections, surveyed corrections or private streetlight data. The original minimum-spanning-forest study remains at `/legacy/`.
+**1,822 signals Â· 19,416 road segments Â· 177,602 original road vertices.** No invented utility assets, electrical connections, surveyed corrections or private streetlight data. The original minimum-spanning-forest study remains at `/legacy/`.
 
 The implementation uses **GDAL, PROJ and GEOS** through pinned Python bindings, plus **ezdxf**. It actually writes and independently checks GeoPackage, DXF and QGIS project files. QGIS and AutoCAD desktop execution is not claimed.
 
@@ -31,7 +31,7 @@ Choose **Review selected asset** to inspect candidates or edit a decision. A coo
 
 ## Source and job context
 
-The frozen snapshot comes from Calgary's [Traffic Signals](https://data.calgary.ca/Health-and-Safety/Traffic-Signals/qr97-4jvx/about_data) and [Major Road Network](https://data.calgary.ca/Transportation-Transit/Major-Road-Network/tqjs-vnhy) datasets under the [Open Government Licence – City of Calgary](https://data.calgary.ca/stories/s/u45n-7awa/). Exact response pages, count reconciliation, metadata, licence extraction and SHA-256 hashes are retained under `sources/`.
+The frozen snapshot comes from Calgary's [Traffic Signals](https://data.calgary.ca/Health-and-Safety/Traffic-Signals/qr97-4jvx/about_data) and [Major Road Network](https://data.calgary.ca/Transportation-Transit/Major-Road-Network/tqjs-vnhy) datasets under the [Open Government Licence â€“ City of Calgary](https://data.calgary.ca/stories/s/u45n-7awa/). Exact response pages, count reconciliation, metadata, licence extraction and SHA-256 hashes are retained under `sources/`.
 
 The project follows selected duties in [Greater Sudbury Utilities' GIS Technician posting](https://gsuinc.ca/wp-content/uploads/2026/06/1-GIS-Technician-Posting-External-2026-06-15.pdf): maintaining GIS/CAD asset records, checking field updates and preparing mapping data. **This historical reference closed July 7, 2026.** The date embedded in its filename is filename evidence, not an inferred publication date. It asks for relevant education and two years of experience; this project does not claim employment or certification.
 
@@ -52,11 +52,13 @@ The independent verifier imports no application helpers, GDAL, GEOS, PROJ or ezd
 
 Qualification runs a real GIS child, changes a review during export, cancels an active child, closes an ownership pipe, rejects an invalid implementation receipt and tests atomic-publication recovery. All authored edits and fault actions are labelled separately from publisher records.
 
-The [workflow](.github/workflows/test.yml) runs Windows/Linux native checks and a real Chromium review/download/conflict workflow. Hosted evidence is described as executed only after a successful run is retained. See [validation](docs/VALIDATION.md) for local evidence.
+The [workflow](.github/workflows/test.yml) runs Windows/Linux native checks and a real Chromium review/download/conflict workflow. All three jobs passed in [the retained hosted run](https://github.com/Michaelhoang8/cable-census/actions/runs/46346174202). See [hosted evidence](docs/CI-EVIDENCE.md) and [local validation](docs/VALIDATION.md).
 
 The [actual browser download](evidence/browser-handoff.zip) contains a clearly labelled workflow-test proposal, 8 m east and 4 m north of signal `1109001256`. Its [independent verification](evidence/browser-download-verification.json) reconciles all source fields and geometry, the saved revision, the review audit and all eight native accepted files. The publisher location is unchanged; this is not a field correction.
 
 ## Running workflows
+
+[Watch the actual browser workflow](evidence/ci/46346174202/browser-workflow.mp4) (22.04 seconds). The [original WebM](evidence/ci/46346174202/actual-browser-workflow/video/3747b21c58e0792069f7acb35f1d54c7.webm), short companion-tab recording, trace, eight PNGs and native export are retained. The MP4 preserves all 551 frames and their presentation times.
 
 These are captures of the actual local application. The [capture manifest](docs/screenshots/manifest.json) binds each image to the client version and records the status-message fix made during browser review. The [browser session](evidence/browser-session.json) distinguishes observed interactions, authored proposals and independent download checks.
 

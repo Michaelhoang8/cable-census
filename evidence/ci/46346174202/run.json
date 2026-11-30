@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "run_id": 46346174202,
+  "url": "https://github.com/Michaelhoang8/cable-census/actions/runs/46346174202",
+  "head_sha": "6d007f5b79f640112691d35014114f8e746d14e9",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 141608857858,
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46346174202,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt playwright==1.58.0",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python -m playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run python scripts/browser_checks.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": 141608858121,
+      "name": "native (ubuntu-24.04)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46346174202,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt ruff==0.14.6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python -m ruff check census scripts tests/test_gis.py tests/test_oracle.py serve.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Run python -m ruff format --check census scripts tests/test_gis.py tests/test_oracle.py serve.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Run npx prettier --check web/app.js web/style.css web/index.html web/legacy.css tests/ui-state.test.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Run npm test",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Run npm run check",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -p 'test_*.py' -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Run python scripts/qualify.py --output .runtime/native-ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Run python scripts/verify_handoff.py --package .runtime/native-ci/authored-proposal-handoff.zip --report .runtime/native-ci/independent-verification.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31
+        }
+      ]
+    },
+    {
+      "id": 141608858180,
+      "name": "native (windows-2022)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46346174202,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt ruff==0.14.6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python -m ruff check census scripts tests/test_gis.py tests/test_oracle.py serve.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Run python -m ruff format --check census scripts tests/test_gis.py tests/test_oracle.py serve.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Run npx prettier --check web/app.js web/style.css web/index.html web/legacy.css tests/ui-state.test.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Run npm test",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Run npm run check",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -p 'test_*.py' -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Run python scripts/qualify.py --output .runtime/native-ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Run python scripts/verify_handoff.py --package .runtime/native-ci/authored-proposal-handoff.zip --report .runtime/native-ci/independent-verification.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15344441199,
+      "name": "native-ubuntu-24.04",
+      "size_in_bytes": 8254492,
+      "url": "https://api.github.com/repos/Michaelhoang8/cable-census/actions/artifacts/15344441199",
+      "archive_download_url": "https://api.github.com/repos/Michaelhoang8/cable-census/actions/artifacts/15344441199/zip",
+      "expired": false,
+      "created_at": "2026-11-30T03:18:50Z",
+      "expires_at": "2027-02-28T03:17:51Z",
+      "updated_at": "2026-11-30T03:18:50Z",
+      "digest": "sha256:84032e79c46436e5c518d2b50a7ee5189686735e912924fe81cb198eb8a2850a",
+      "workflow_run": {
+        "id": 46346174202,
+        "repository_id": 1456429494,
+        "head_repository_id": 1456429494,
+        "head_branch": "main",
+        "head_sha": "6d007f5b79f640112691d35014114f8e746d14e9"
+      }
+    },
+    {
+      "id": 15343364915,
+      "name": "native-windows-2022",
+      "size_in_bytes": 8309162,
+      "url": "https://api.github.com/repos/Michaelhoang8/cable-census/actions/artifacts/15343364915",
+      "archive_download_url": "https://api.github.com/repos/Michaelhoang8/cable-census/actions/artifacts/15343364915/zip",
+      "expired": false,
+      "created_at": "2026-11-30T03:19:37Z",
+      "expires_at": "2027-02-28T03:17:51Z",
+      "updated_at": "2026-11-30T03:19:37Z",
+      "digest": "sha256:832446104438d886f60e56226f452cff3ac05555b10c7e5c3704e4a4e2ff373e",
+      "workflow_run": {
+        "id": 46346174202,
+        "repository_id": 1456429494,
+        "head_repository_id": 1456429494,
+        "head_branch": "main",
+        "head_sha": "6d007f5b79f640112691d35014114f8e746d14e9"
+      }
+    },
+    {
+      "id": 15343334845,
+      "name": "actual-browser-workflow",
+      "size_in_bytes": 14197551,
+      "url": "https://api.github.com/repos/Michaelhoang8/cable-census/actions/artifacts/15343334845",
+      "archive_download_url": "https://api.github.com/repos/Michaelhoang8/cable-census/actions/artifacts/15343334845/zip",
+      "expired": false,
+      "created_at": "2026-11-30T03:18:59Z",
+      "expires_at": "2027-02-28T03:17:51Z",
+      "updated_at": "2026-11-30T03:18:59Z",
+      "digest": "sha256:9a9d8beab0413a46613cbf873a7b847c98643c70c21a3780711ca36ea1f539e6",
+      "workflow_run": {
+        "id": 46346174202,
+        "repository_id": 1456429494,
+        "head_repository_id": 1456429494,
+        "head_branch": "main",
+        "head_sha": "6d007f5b79f640112691d35014114f8e746d14e9"
+      }
+    }
+  ],
+  "scope": "Original hosted Linux/Windows native qualification artifacts and actual Chromium workflow. Separate root rechecks consume the retained downloaded ZIPs. Hosted temporary SQLite state was not uploaded; the browser-native export, native qualification folders, recordings and original logs are retained. Browser authored +5m east proposal differs from root's +8m east/+4m north proposal. Two recordings are the main workflow and the short stale-review companion tab; no synthetic or edited interaction sequence.",
+  "recording": {
+    "source": "actual-browser-workflow/video/3747b21c58e0792069f7acb35f1d54c7.webm",
+    "role": "Main workflow, identified by22.04s duration versus1.56s companion and the recorded trace/page lifecycle",
+    "mp4": "browser-workflow.mp4",
+    "conversion": "video-conversion.json"
+  }
+}
