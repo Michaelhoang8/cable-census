@@ -14,7 +14,6 @@ evidence/native/** whitespace=-blank-at-eol,-blank-at-eof
 # Preserve captured and inherited bytes used by the publication inventory.
 evidence/browser-* -whitespace
 web/fonts/** -whitespace
-docs/job-source.json -text -whitespace
 docs/LEGACY.md -text -whitespace
 run.py -text -whitespace
 tests/test_server.py -text -whitespace

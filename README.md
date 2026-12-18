@@ -33,9 +33,7 @@ Choose **Review selected asset** to inspect candidates or edit a decision. A coo
 
 The frozen snapshot comes from Calgary's [Traffic Signals](https://data.calgary.ca/Health-and-Safety/Traffic-Signals/qr97-4jvx/about_data) and [Major Road Network](https://data.calgary.ca/Transportation-Transit/Major-Road-Network/tqjs-vnhy) datasets under the [Open Government Licence Ã¢â‚¬â€œ City of Calgary](https://data.calgary.ca/stories/s/u45n-7awa/). Exact response pages, count reconciliation, metadata, licence extraction and SHA-256 hashes are retained under `sources/`.
 
-The project follows selected duties in [Greater Sudbury Utilities' GIS Technician posting](https://gsuinc.ca/wp-content/uploads/2026/06/1-GIS-Technician-Posting-External-2026-06-15.pdf): maintaining GIS/CAD asset records, checking field updates and preparing mapping data. **This historical reference closed July 7, 2026.** The date embedded in its filename is filename evidence, not an inferred publication date. It asks for relevant education and two years of experience; this project does not claim employment or certification.
-
-See [job evidence](docs/job-source.json), [provenance](docs/PROVENANCE.md), [geometry/export contract](docs/CONTRACT.md), [architecture](docs/ARCHITECTURE.md), [runbook](docs/RUNBOOK.md), and [interview guide](docs/INTERVIEW.md).
+See [provenance](docs/PROVENANCE.md), [geometry/export contract](docs/CONTRACT.md), [architecture](docs/ARCHITECTURE.md) and [runbook](docs/RUNBOOK.md).
 
 ## Verification
 
