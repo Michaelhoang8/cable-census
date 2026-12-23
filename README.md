@@ -29,7 +29,7 @@ Choose **Review selected asset** to inspect candidates or edit a decision. A coo
 - DXF contains metre coordinates, separate source/review layers and source IDs in XDATA. Its mandatory CRS sidecar supplies EPSG:32612; native DXF georeferencing is not assumed.
 - Expected revisions reject stale saves. Body-bound request IDs make exact retries idempotent. An OS lifetime lock prevents two owners from recovering the same workspace.
 
-## Source and job context
+## Source
 
 The frozen snapshot comes from Calgary's [Traffic Signals](https://data.calgary.ca/Health-and-Safety/Traffic-Signals/qr97-4jvx/about_data) and [Major Road Network](https://data.calgary.ca/Transportation-Transit/Major-Road-Network/tqjs-vnhy) datasets under the [Open Government Licence Ã¢â‚¬â€œ City of Calgary](https://data.calgary.ca/stories/s/u45n-7awa/). Exact response pages, count reconciliation, metadata, licence extraction and SHA-256 hashes are retained under `sources/`.
 
