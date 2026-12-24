@@ -99,7 +99,7 @@
   },
   "note_inspection_followup": {
     "report": "evidence/note-inspection-race-followup.json",
-    "sha256": "9ad74a285357881407f99c551e1bd822745739e091f3b370172dfe5a5bebb690",
+    "sha256": "bce89699a3c31ee9dde46903aa58ca754772fb5043957fe7bb4bcbeb20ad4273",
     "source_sha256": {
       "web/app.js": "11df4be605f71bbe9adba8c18aed0a1c7da0b17a616d61f9f22adfb9b4b22671",
       "tests/ui-state.test.js": "ef74f32c504607e84743040fe661aeeb690a06d0ab5c36c1971c34276579ce4a",

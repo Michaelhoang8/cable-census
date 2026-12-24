@@ -104,8 +104,8 @@
       "sha256": "b811c547e7976d5b51db04912ce7e13cf61b188f205431a687f495ff1bc75951"
     },
     "docs/screenshots/manifest.json": {
-      "bytes": 10402,
-      "sha256": "fef4a97fc118f6d593b8018ea6f61fb825e795bc62ce05b4c047006c7cde5930"
+      "bytes": 10390,
+      "sha256": "0f5f383aa1140e404fa17a5d1e710a4217b479725be59cd6f0b427e497f4d6e7"
     },
     "docs/screenshots/mobile-comparison.jpg": {
       "bytes": 33542,
@@ -160,8 +160,8 @@
       "sha256": "e4825a1069be43dde4df51ea05488a448c33e0f42321801ad7b8eecd86215ed2"
     },
     "evidence/browser-session.json": {
-      "bytes": 6449,
-      "sha256": "ffa81e46aae6e4a9ac43d27fbc6d86af636055102b2d9968dc4b5907200572d3"
+      "bytes": 6431,
+      "sha256": "51dd653c67ffa6f6fc27e651d71ba250da2f1ec454edeb88d865fad71891cc94"
     },
     "evidence/ci/46346174202/actual-browser-workflow/browser-handoff.zip": {
       "bytes": 8260576,
@@ -409,7 +409,7 @@
     },
     "evidence/local-checks.json": {
       "bytes": 5615,
-      "sha256": "40969d42f9f803c26d7357a6db897e44e6c942fccc71294a997aa7e70aa91311"
+      "sha256": "290c5da43131df2c3560613a33ab56aaa0267b175fa089055142ba563bbed1aa"
     },
     "evidence/native/authored-proposal-handoff.zip": {
       "bytes": 8314906,
@@ -437,7 +437,7 @@
     },
     "evidence/note-inspection-race-followup.json": {
       "bytes": 2290,
-      "sha256": "9ad74a285357881407f99c551e1bd822745739e091f3b370172dfe5a5bebb690"
+      "sha256": "bce89699a3c31ee9dde46903aa58ca754772fb5043957fe7bb4bcbeb20ad4273"
     },
     "evidence/numerical-review.json": {
       "bytes": 4317,

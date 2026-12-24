@@ -54,7 +54,7 @@
       "caption": "Actual central-city source signal 1109001256 before review; linked original/review maps.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/source.jpg",
@@ -68,7 +68,7 @@
       "caption": "Publisher datasets, exact snapshot, licence and explicit EPSG:4326 to EPSG:32612 coordinate convention.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/asset-record.jpg",
@@ -82,7 +82,7 @@
       "caption": "Selected source asset and its original equipment/location attributes.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/proposal.jpg",
@@ -96,7 +96,7 @@
       "caption": "Authored workflow-test proposal, 8 m east and 4 m north, before the revision-1 save.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/revision-conflict.jpg",
@@ -110,7 +110,7 @@
       "caption": "Actual second-tab revision-0 save rejected with HTTP 409; its unsaved draft remains visible.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/saved-comparison.jpg",
@@ -124,7 +124,7 @@
       "caption": "Saved revision 1: unchanged publisher coordinates beside the explicitly authored proposal.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/candidates.jpg",
@@ -138,7 +138,7 @@
       "caption": "Actual segment 17314 candidate and exact endpoint topology inspection.",
       "client_binding": "pre_terminal_status_fix",
       "client_sha256": "b368e14e6746a89069b9fac69c4a89701edca04e231d7257abc01221c0e513a9",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/handoff.jpg",
@@ -152,7 +152,7 @@
       "caption": "Second explicit revision-1 native build completed; corrected terminal status and download link.",
       "client_binding": "final",
       "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/mobile.jpg",
@@ -166,7 +166,7 @@
       "caption": "Actual narrow-screen source-map view; document width 375 px.",
       "client_binding": "final",
       "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/mobile-comparison.jpg",
@@ -180,7 +180,7 @@
       "caption": "Actual narrow-screen stacked source/proposal comparison for the saved review.",
       "client_binding": "final",
       "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/mobile-editor.jpg",
@@ -194,7 +194,7 @@
       "caption": "Actual narrow-screen saved review fields after keyboard focus; no new mutation.",
       "client_binding": "final",
       "client_sha256": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     },
     {
       "file": "docs/screenshots/legacy.jpg",
@@ -208,7 +208,7 @@
       "caption": "Original network engine: require D-F cost 8; final cost 18, baseline 14, one component, cycle-property check passed.",
       "client_binding": "legacy",
       "client_sha256": "e7cc497b8b32b1222ecad7e2e7c097baf0efb46febf5eef9e4388c5146ccd9ee",
-      "source": "Actual running local application captured by root through CUA; original JPEG bytes retained without editing."
+      "source": "Actual running local application captured in a local browser; original JPEG bytes retained without editing."
     }
   ]
 }

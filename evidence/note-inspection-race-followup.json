@@ -10,8 +10,8 @@
     "scripts/browser_checks.py": "ec78ffc20b7271fbfd5f48d62ada5e5db699acef33c713c45636e193034d2bc5",
     "evidence/ui-before-note-race.js": "f51c082e522b6b6d5b13c6f825f7a668b5864737fa8a9aedabee7fb830ab32be"
   },
-  "preserved_capture_manifest_sha256": "fef4a97fc118f6d593b8018ea6f61fb825e795bc62ce05b4c047006c7cde5930",
-  "preserved_browser_session_sha256": "ffa81e46aae6e4a9ac43d27fbc6d86af636055102b2d9968dc4b5907200572d3",
+  "preserved_capture_manifest_sha256": "0f5f383aa1140e404fa17a5d1e710a4217b479725be59cd6f0b427e497f4d6e7",
+  "preserved_browser_session_sha256": "51dd653c67ffa6f6fc27e651d71ba250da2f1ec454edeb88d865fad71891cc94",
   "executed_checks": [
     {
       "command": "node --test --test-name-pattern=\"typing a note preserves\" .runtime/ui-state-before-note.test.mjs",

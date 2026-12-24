@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "recorded_at_utc": "2026-11-30T03:15:56.427515+00:00",
-  "scope": "Actual root-operated CUA browser observations relayed during the coordinated session, plus this agent's separate executed file and read-only SQLite verification. No invented interactions or local Playwright execution.",
+  "scope": "Actual browser observations relayed during the coordinated session, plus this agent's separate executed file and read-only SQLite verification. No invented interactions or local Playwright execution.",
   "source_snapshot": "1025d1aeb4811b49b2f53f7b8eaf0635965bbc0bb66974c3d726ff3484aaac28",
   "native_method_sha256": "cb14c69f2eda37aa15e148d306ad0e8bc1924c4e220a475935ed134935a1ef6e",
   "source_xy_m": [
@@ -62,7 +62,7 @@
   "final_ledger_report": "evidence/browser-final-ledger.json",
   "final_ledger_sha256": "8a0300ce0506c37293e32cb4c7a0c3f3c3bee91bce48559b485d8f589c6b2513",
   "capture_manifest": "docs/screenshots/manifest.json",
-  "capture_manifest_sha256": "fef4a97fc118f6d593b8018ea6f61fb825e795bc62ce05b4c047006c7cde5930",
+  "capture_manifest_sha256": "0f5f383aa1140e404fa17a5d1e710a4217b479725be59cd6f0b427e497f4d6e7",
   "capture_file_sha256": {
     "docs/screenshots/overview.jpg": "ddc905030a6779a100fb2df5336500b1303326c609ce38e6f84bdfed8eca5eb1",
     "docs/screenshots/source.jpg": "7cc3bca12112b02716330f330d749566722e7e6abeae9205819ed19952d9596c",
