@@ -20,3 +20,6 @@ tests/test_server.py -text -whitespace
 
 # Keep hosted native output, trace, and recordings byte-for-byte.
 evidence/ci/** -text -whitespace
+
+greenwave/page/text* -text -whitespace
+docs/screenshots/*.webp -text
