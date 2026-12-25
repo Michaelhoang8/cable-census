@@ -29,7 +29,7 @@
       "child_pid": 40592,
       "returncode": 1,
       "child_identity": {
-        "executable": "C:\\Users\\monst\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "executable": "python.exe",
         "parent_pid": 32680,
         "pid": 40592
       },
